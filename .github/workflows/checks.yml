@@ -1,0 +1,28 @@
+# Shared checks, maintained in the public bakissalabs/.github repository: commit and pull
+# request attribution, secrets (gitleaks), in a single job. Skipped without a runner on the
+# push of a squash merge and on a pull request edit that changes neither the description nor
+# the base. Always `@v1`, never `@main`.
+name: checks
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# One live run per pull request; a title-only edit and every push get a group of their own.
+concurrency:
+  group: >-
+    ${{ github.workflow }}-${{
+    github.event_name == 'pull_request'
+    && !(github.event.action == 'edited' && !github.event.changes.body && !github.event.changes.base)
+    && github.event.pull_request.number
+    || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    uses: bakissalabs/.github/.github/workflows/checks.yml@v1

@@ -1,0 +1,6 @@
+# gitleaks configuration, read by the shared `checks` workflow (bakissalabs/.github).
+# Default rules; a false positive is allowed here by name, never a whole directory.
+title = "bank-reconciliation-agent"
+
+[extend]
+useDefault = true
