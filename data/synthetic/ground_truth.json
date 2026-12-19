@@ -1,0 +1,1701 @@
+{
+  "lines": [
+    {
+      "allocations": [
+        {
+          "amount": "1145.14",
+          "invoice_id": "INV-011"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260901-0001",
+      "note": "instalment 1 of 2"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4532.63",
+          "invoice_id": "INV-009"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260901-0002",
+      "note": "instalment 1 of 2"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4860.68",
+          "invoice_id": "INV-023"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20260902-0003",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260902-0004",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260902-0005",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "6186.74",
+          "invoice_id": "INV-010"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260903-0006",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "3155.08",
+          "invoice_id": "INV-004"
+        }
+      ],
+      "category": "rounding",
+      "line_id": "20260903-0007",
+      "note": "paid within a few cents"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260904-0008",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260905-0009",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260908-0010",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260908-0011",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2366.88",
+          "invoice_id": "INV-018"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260909-0012",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "6080.95",
+          "invoice_id": "INV-005"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260909-0013",
+      "note": "instalment 1 of 2"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260909-0014",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260909-0015",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "6124.77",
+          "invoice_id": "INV-013"
+        }
+      ],
+      "category": "bank_fee",
+      "line_id": "20260910-0016",
+      "note": "10.62 of bank fees withheld"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2309.87",
+          "invoice_id": "INV-020"
+        }
+      ],
+      "category": "bank_fee",
+      "line_id": "20260910-0017",
+      "note": "7.87 of bank fees withheld"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260910-0018",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260910-0019",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260910-0020",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "979.50",
+          "invoice_id": "INV-003"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260911-0021",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "347.70",
+          "invoice_id": "INV-033"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260911-0022",
+      "note": "instalment 1 of 2"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260911-0023",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "duplicate",
+      "line_id": "20260913-0024",
+      "note": "second payment of F2026-869"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2349.27",
+          "invoice_id": "INV-022"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20260914-0025",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260914-0026",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260915-0027",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260915-0028",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260915-0029",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260915-0030",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260915-0031",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260915-0032",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2256.48",
+          "invoice_id": "INV-028"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260917-0033",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "601.13",
+          "invoice_id": "INV-025"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260917-0034",
+      "note": "instalment 1 of 3"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260917-0035",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260917-0036",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "575.12",
+          "invoice_id": "INV-043"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260918-0037",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5054.98",
+          "invoice_id": "INV-007"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260918-0038",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260918-0039",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260918-0040",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1349.29",
+          "invoice_id": "INV-019"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260921-0041",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "6002.84",
+          "invoice_id": "INV-049"
+        },
+        {
+          "amount": "1862.94",
+          "invoice_id": "INV-017"
+        }
+      ],
+      "category": "grouped_name",
+      "line_id": "20260921-0042",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "15279.68",
+          "invoice_id": "INV-001"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260922-0043",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "143.83",
+          "invoice_id": "INV-031"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260922-0044",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1457.45",
+          "invoice_id": "INV-011"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260922-0045",
+      "note": "instalment 2 of 2"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4085.37",
+          "invoice_id": "INV-015"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260922-0046",
+      "note": "instalment 1 of 3"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5580.36",
+          "invoice_id": "INV-008"
+        },
+        {
+          "amount": "11626.22",
+          "invoice_id": "INV-006"
+        }
+      ],
+      "category": "grouped_name",
+      "line_id": "20260922-0047",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260922-0048",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260922-0049",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260922-0050",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260923-0051",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1716.37",
+          "invoice_id": "INV-032"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20260924-0052",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260924-0053",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "3367.70",
+          "invoice_id": "INV-002"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260925-0054",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "12698.77",
+          "invoice_id": "INV-012"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260925-0055",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4071.90",
+          "invoice_id": "INV-038"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260925-0056",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "10481.20",
+          "invoice_id": "INV-014"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20260925-0057",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260925-0058",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260925-0059",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "3730.91",
+          "invoice_id": "INV-053"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260928-0060",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1204.87",
+          "invoice_id": "INV-009"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260928-0061",
+      "note": "instalment 2 of 2"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2134.96",
+          "invoice_id": "INV-056"
+        },
+        {
+          "amount": "1394.21",
+          "invoice_id": "INV-057"
+        },
+        {
+          "amount": "123.60",
+          "invoice_id": "INV-058"
+        }
+      ],
+      "category": "grouped_name",
+      "line_id": "20260928-0062",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260928-0063",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260928-0064",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260928-0065",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260928-0066",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260928-0067",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2891.03",
+          "invoice_id": "INV-021"
+        },
+        {
+          "amount": "9640.49",
+          "invoice_id": "INV-030"
+        },
+        {
+          "amount": "7305.13",
+          "invoice_id": "INV-042"
+        }
+      ],
+      "category": "grouped_reference",
+      "line_id": "20260929-0068",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260929-0069",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260929-0070",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5513.09",
+          "invoice_id": "INV-016"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20260930-0071",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4053.96",
+          "invoice_id": "INV-005"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20260930-0072",
+      "note": "instalment 2 of 2"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20260930-0073",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4626.01",
+          "invoice_id": "INV-035"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261001-0074",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "9338.63",
+          "invoice_id": "INV-027"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20261001-0075",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "12745.19",
+          "invoice_id": "INV-037"
+        }
+      ],
+      "category": "poor_label",
+      "line_id": "20261001-0076",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261001-0077",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261001-0078",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261002-0079",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261002-0080",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4511.02",
+          "invoice_id": "INV-059"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261005-0081",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "25.75",
+          "invoice_id": "INV-026"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20261005-0082",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "duplicate",
+      "line_id": "20261005-0083",
+      "note": "second payment of FA-2026-0013"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261005-0084",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261005-0085",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261005-0086",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "592.02",
+          "invoice_id": "INV-033"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20261006-0087",
+      "note": "instalment 2 of 2"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261007-0088",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261007-0089",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "889.00",
+          "invoice_id": "INV-061"
+        }
+      ],
+      "category": "rounding",
+      "line_id": "20261008-0090",
+      "note": "paid rounded to the euro"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "91.41",
+          "invoice_id": "INV-062"
+        },
+        {
+          "amount": "23314.60",
+          "invoice_id": "INV-051"
+        }
+      ],
+      "category": "grouped_reference",
+      "line_id": "20261008-0091",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261008-0092",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5383.28",
+          "invoice_id": "INV-045"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261009-0093",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "10664.92",
+          "invoice_id": "INV-066"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20261009-0094",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "439.86",
+          "invoice_id": "INV-025"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20261009-0095",
+      "note": "instalment 2 of 3"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "841.01",
+          "invoice_id": "INV-041"
+        }
+      ],
+      "category": "poor_label",
+      "line_id": "20261012-0096",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "121.95",
+          "invoice_id": "INV-015"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20261012-0097",
+      "note": "instalment 2 of 3"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261012-0098",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261013-0099",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261013-0100",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "270.08",
+          "invoice_id": "INV-039"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261014-0101",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "253.01",
+          "invoice_id": "INV-063"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20261014-0102",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261014-0103",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1313.32",
+          "invoice_id": "INV-024"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261015-0104",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261015-0105",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "3883.73",
+          "invoice_id": "INV-052"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261016-0106",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "17267.22",
+          "invoice_id": "INV-029"
+        }
+      ],
+      "category": "poor_label",
+      "line_id": "20261016-0107",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261016-0108",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261016-0109",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261016-0110",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "7437.85",
+          "invoice_id": "INV-036"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261019-0111",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2007.59",
+          "invoice_id": "INV-048"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20261019-0112",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "duplicate",
+      "line_id": "20261019-0113",
+      "note": "second payment of INV-00245"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1901.63",
+          "invoice_id": "INV-034"
+        }
+      ],
+      "category": "recurring",
+      "line_id": "20261020-0114",
+      "note": "oldest open invoice first"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "22215.26",
+          "invoice_id": "INV-065"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261022-0115",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261022-0116",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261022-0117",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261022-0118",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "3370.60",
+          "invoice_id": "INV-040"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261023-0119",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5702.71",
+          "invoice_id": "INV-068"
+        }
+      ],
+      "category": "poor_label",
+      "line_id": "20261023-0120",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261023-0121",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5214.67",
+          "invoice_id": "INV-060"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261026-0122",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "3396.00",
+          "invoice_id": "INV-054"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261026-0123",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5055.95",
+          "invoice_id": "INV-046"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261026-0124",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "587.46",
+          "invoice_id": "INV-075"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20261026-0125",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "6731.10",
+          "invoice_id": "INV-064"
+        }
+      ],
+      "category": "bank_fee",
+      "line_id": "20261026-0126",
+      "note": "6.32 of bank fees withheld"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261026-0127",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261026-0128",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261026-0129",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "11714.17",
+          "invoice_id": "INV-070"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20261027-0130",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261027-0131",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261027-0132",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261027-0133",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1617.39",
+          "invoice_id": "INV-055"
+        }
+      ],
+      "category": "rounding",
+      "line_id": "20261028-0134",
+      "note": "paid within a few cents"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261028-0135",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261028-0136",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261028-0137",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261028-0138",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2221.84",
+          "invoice_id": "INV-050"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261029-0139",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "5941.90",
+          "invoice_id": "INV-085"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261029-0140",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4470.86",
+          "invoice_id": "INV-047"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20261029-0141",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "425.19",
+          "invoice_id": "INV-025"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20261029-0142",
+      "note": "instalment 3 of 3"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261029-0143",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1409.25",
+          "invoice_id": "INV-044"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261030-0144",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "12907.11",
+          "invoice_id": "INV-073"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20261030-0145",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "8443.15",
+          "invoice_id": "INV-074"
+        }
+      ],
+      "category": "poor_label",
+      "line_id": "20261030-0146",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261030-0147",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261030-0148",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "13274.25",
+          "invoice_id": "INV-072"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261102-0149",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261102-0150",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1890.24",
+          "invoice_id": "INV-015"
+        }
+      ],
+      "category": "partial",
+      "line_id": "20261103-0151",
+      "note": "instalment 3 of 3"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261103-0152",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1268.72",
+          "invoice_id": "INV-089"
+        }
+      ],
+      "category": "rounding",
+      "line_id": "20261104-0153",
+      "note": "paid within a few cents"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261104-0154",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1901.63",
+          "invoice_id": "INV-067"
+        }
+      ],
+      "category": "recurring",
+      "line_id": "20261105-0155",
+      "note": "oldest open invoice first"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261105-0156",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261105-0157",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261105-0158",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "126.41",
+          "invoice_id": "INV-081"
+        }
+      ],
+      "category": "rounding",
+      "line_id": "20261106-0159",
+      "note": "paid within a few cents"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "426.32",
+          "invoice_id": "INV-078"
+        },
+        {
+          "amount": "11183.11",
+          "invoice_id": "INV-082"
+        }
+      ],
+      "category": "grouped_reference",
+      "line_id": "20261106-0160",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261106-0161",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261106-0162",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "duplicate",
+      "line_id": "20261108-0163",
+      "note": "second payment of INV-00574"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1503.26",
+          "invoice_id": "INV-086"
+        }
+      ],
+      "category": "name_only",
+      "line_id": "20261109-0164",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261109-0165",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261110-0166",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261110-0167",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1963.69",
+          "invoice_id": "INV-069"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20261111-0168",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261111-0169",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261111-0170",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "14893.88",
+          "invoice_id": "INV-083"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261112-0171",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261112-0172",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261115-0173",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "127.91",
+          "invoice_id": "INV-080"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261116-0174",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "157.17",
+          "invoice_id": "INV-088"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261116-0175",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261116-0176",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261116-0177",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1126.28",
+          "invoice_id": "INV-071"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261117-0178",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "228.38",
+          "invoice_id": "INV-091"
+        }
+      ],
+      "category": "reference_variant",
+      "line_id": "20261117-0179",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "14049.53",
+          "invoice_id": "INV-076"
+        }
+      ],
+      "category": "poor_label",
+      "line_id": "20261119-0180",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "4438.35",
+          "invoice_id": "INV-084"
+        }
+      ],
+      "category": "rounding",
+      "line_id": "20261120-0181",
+      "note": "paid within a few cents"
+    },
+    {
+      "allocations": [
+        {
+          "amount": "2269.39",
+          "invoice_id": "INV-087"
+        },
+        {
+          "amount": "5234.17",
+          "invoice_id": "INV-077"
+        },
+        {
+          "amount": "14279.41",
+          "invoice_id": "INV-090"
+        }
+      ],
+      "category": "grouped_reference",
+      "line_id": "20261120-0182",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "13220.62",
+          "invoice_id": "INV-079"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261124-0183",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261124-0184",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261124-0185",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "1901.63",
+          "invoice_id": "INV-092"
+        }
+      ],
+      "category": "recurring",
+      "line_id": "20261125-0186",
+      "note": "oldest open invoice first"
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261125-0187",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261126-0188",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261126-0189",
+      "note": ""
+    },
+    {
+      "allocations": [
+        {
+          "amount": "9282.60",
+          "invoice_id": "INV-093"
+        }
+      ],
+      "category": "exact_reference",
+      "line_id": "20261127-0190",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261127-0191",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261127-0192",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261127-0193",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261127-0194",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261127-0195",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261128-0196",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261128-0197",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261128-0198",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261128-0199",
+      "note": ""
+    },
+    {
+      "allocations": [],
+      "category": "no_invoice",
+      "line_id": "20261130-0200",
+      "note": ""
+    }
+  ],
+  "seed": 4242,
+  "version": "1.0.0"
+}

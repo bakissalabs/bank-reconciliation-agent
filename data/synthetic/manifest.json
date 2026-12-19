@@ -1,0 +1,13 @@
+{
+  "generator": "bank-reconciliation-agent",
+  "invoices": 99,
+  "seed": 4242,
+  "sha256": {
+    "ground_truth.json": "37a7bf02047b3b0bbff7db89b472b4697767b928c846cd802a5a579152c91c86",
+    "invoices.json": "dbe2735f7b2a85029096af6709b9fbbcd456c930ad2546824c85ce8878212a7b",
+    "statement.camt053.xml": "0222f4f3e5d32f33e75cf1b631a965e75c7477efac8d72bad2da8434075b15b2",
+    "statement.csv": "b4f49998741227cad9f87720984357a17bf1be60eb037c3a9fa7e844cca346b8"
+  },
+  "statement_lines": 200,
+  "version": "1.0.0"
+}

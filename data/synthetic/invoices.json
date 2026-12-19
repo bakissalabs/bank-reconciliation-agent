@@ -1,0 +1,6545 @@
+{
+  "invoices": [
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999626833257692085345",
+        "name": "Groupe Sauvelin SA",
+        "postcode": "34000",
+        "siren": "851297267",
+        "street": "113 rue Pasteur",
+        "vat_id": "FR56851297267"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-08-30",
+      "id": "INV-001",
+      "issue_date": "2026-07-31",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "3507.42",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "1169.14",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1178.44",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1178.44",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "7709.76",
+          "number": 3,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "963.72",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "337.45",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "337.45",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0001",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "15279.68",
+      "total_net": "12733.07",
+      "total_vat": "2546.61",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2546.61",
+          "taxable_amount": "12733.07"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-04",
+      "id": "INV-002",
+      "issue_date": "2026-08-05",
+      "lines": [
+        {
+          "description": "Location de matériel",
+          "net_amount": "295.81",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "295.81",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "2289.21",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "763.07",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "221.40",
+          "number": 3,
+          "quantity": "6",
+          "unit_code": "C62",
+          "unit_price": "36.90",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "202600487",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999353375826679478380",
+        "name": "Atelier Escalin SA",
+        "postcode": "67000",
+        "siren": "699642872",
+        "street": "4 place des Lilas",
+        "vat_id": "FR45699642872"
+      },
+      "total_gross": "3367.70",
+      "total_net": "2806.42",
+      "total_vat": "561.28",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "561.28",
+          "taxable_amount": "2806.42"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-04",
+      "id": "INV-003",
+      "issue_date": "2026-08-05",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "928.44",
+          "number": 1,
+          "quantity": "12",
+          "unit_code": "C62",
+          "unit_price": "77.37",
+          "vat_rate": "5.5"
+        }
+      ],
+      "number": "F2026-869",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lille",
+        "country": "FR",
+        "iban": "FR7699999190159973018223117",
+        "name": "Compagnie Jarlemont EURL",
+        "postcode": "59000",
+        "siren": "856002340",
+        "street": "6 allée Jean Jaurès",
+        "vat_id": "FR29856002340"
+      },
+      "total_gross": "979.50",
+      "total_net": "928.44",
+      "total_vat": "51.06",
+      "vat": [
+        {
+          "rate": "5.5",
+          "tax_amount": "51.06",
+          "taxable_amount": "928.44"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999145844355900363757",
+        "name": "Groupe Calimbre EURL",
+        "postcode": "35000",
+        "siren": "863303665",
+        "street": "35 allée du Moulin",
+        "vat_id": "FR46863303665"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-05",
+      "id": "INV-004",
+      "issue_date": "2026-08-06",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "2629.26",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "876.42",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0002",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "3155.11",
+      "total_net": "2629.26",
+      "total_vat": "525.85",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "525.85",
+          "taxable_amount": "2629.26"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999412303620701414634",
+        "name": "Comptoir Gravonne SARL",
+        "postcode": "67000",
+        "siren": "273065995",
+        "street": "83 boulevard de la Gare",
+        "vat_id": "FR17273065995"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-06",
+      "id": "INV-005",
+      "issue_date": "2026-08-07",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "3722.52",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "620.42",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "2269.04",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2269.04",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "2454.20",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2454.20",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0003",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "10134.91",
+      "total_net": "8445.76",
+      "total_vat": "1689.15",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1689.15",
+          "taxable_amount": "8445.76"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-07",
+      "id": "INV-006",
+      "issue_date": "2026-08-08",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "920.16",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "460.08",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "1403.88",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "467.96",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1597.17",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1597.17",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "5767.31",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "5767.31",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0004",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "11626.22",
+      "total_net": "9688.52",
+      "total_vat": "1937.70",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1937.70",
+          "taxable_amount": "9688.52"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999145844355900363757",
+        "name": "Groupe Calimbre EURL",
+        "postcode": "35000",
+        "siren": "863303665",
+        "street": "35 allée du Moulin",
+        "vat_id": "FR46863303665"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-08",
+      "id": "INV-007",
+      "issue_date": "2026-08-09",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "495.24",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "165.08",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "2828.94",
+          "number": 2,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "471.49",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "888.30",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "444.15",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0005",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5054.98",
+      "total_net": "4212.48",
+      "total_vat": "842.50",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "842.50",
+          "taxable_amount": "4212.48"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-08",
+      "id": "INV-008",
+      "issue_date": "2026-08-09",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "828.96",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "276.32",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "1378.29",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "459.43",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "585.44",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "292.72",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "1857.61",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1857.61",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0006",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5580.36",
+      "total_net": "4650.30",
+      "total_vat": "930.06",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "930.06",
+          "taxable_amount": "4650.30"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Lyon",
+        "country": "FR",
+        "iban": "FR7699999094201925054423004",
+        "name": "Maison Montclarin SASU",
+        "postcode": "69003",
+        "siren": "996948501",
+        "street": "35 avenue des Peupliers",
+        "vat_id": "FR89996948501"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-09",
+      "id": "INV-009",
+      "issue_date": "2026-08-10",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "579.89",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "579.89",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "775.16",
+          "number": 2,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "387.58",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "3426.20",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "1713.10",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0007",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5737.50",
+      "total_net": "4781.25",
+      "total_vat": "956.25",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "956.25",
+          "taxable_amount": "4781.25"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999896761558311185197",
+        "name": "Laboratoire Sablonne SARL",
+        "postcode": "44000",
+        "siren": "795239490",
+        "street": "56 place des Lilas",
+        "vat_id": "FR87795239490"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-11",
+      "id": "INV-010",
+      "issue_date": "2026-08-12",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "5155.62",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "859.27",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0008",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "6186.74",
+      "total_net": "5155.62",
+      "total_vat": "1031.12",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1031.12",
+          "taxable_amount": "5155.62"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-11",
+      "id": "INV-011",
+      "issue_date": "2026-08-12",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "115.95",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "38.65",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "218.10",
+          "number": 2,
+          "quantity": "10",
+          "unit_code": "C62",
+          "unit_price": "21.81",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "1866.96",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "622.32",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "202600058",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999607132238256358514",
+        "name": "Ateliers Mirandol SAS",
+        "postcode": "35000",
+        "siren": "453631558",
+        "street": "114 place de la République",
+        "vat_id": "FR12453631558"
+      },
+      "total_gross": "2602.59",
+      "total_net": "2201.01",
+      "total_vat": "401.58",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "373.39",
+          "taxable_amount": "1866.96"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "21.81",
+          "taxable_amount": "218.10"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "6.38",
+          "taxable_amount": "115.95"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-13",
+      "id": "INV-012",
+      "issue_date": "2026-08-14",
+      "lines": [
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "2281.43",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2281.43",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "844.48",
+          "number": 2,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "422.24",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "3025.44",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "1512.72",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "4430.96",
+          "number": 4,
+          "quantity": "4",
+          "unit_code": "DAY",
+          "unit_price": "1107.74",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0009",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "12698.77",
+      "total_net": "10582.31",
+      "total_vat": "2116.46",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2116.46",
+          "taxable_amount": "10582.31"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999535203650261759027",
+        "name": "Cabinet Aubrelin SAS",
+        "postcode": "34000",
+        "siren": "600877583",
+        "street": "113 avenue des Lilas",
+        "vat_id": "FR87600877583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-13",
+      "id": "INV-013",
+      "issue_date": "2026-08-14",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "356.62",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "356.62",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "747.76",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "747.76",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "225.72",
+          "number": 3,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "25.08",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "3801.54",
+          "number": 4,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "1267.18",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0010",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "6135.39",
+      "total_net": "5131.64",
+      "total_vat": "1003.75",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "981.18",
+          "taxable_amount": "4905.92"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "22.57",
+          "taxable_amount": "225.72"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999291785924604276712",
+        "name": "Ateliers Fendrel EURL",
+        "postcode": "35000",
+        "siren": "110136983",
+        "street": "29 allée du Marché",
+        "vat_id": "FR55110136983"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-14",
+      "id": "INV-014",
+      "issue_date": "2026-08-15",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "97.50",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "32.50",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "6171.54",
+          "number": 2,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "1028.59",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Développement logiciel",
+          "net_amount": "1463.16",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "487.72",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "1010.26",
+          "number": 4,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "505.13",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0011",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "10481.20",
+      "total_net": "8742.46",
+      "total_vat": "1738.74",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1728.99",
+          "taxable_amount": "8644.96"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "9.75",
+          "taxable_amount": "97.50"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999412303620701414634",
+        "name": "Comptoir Gravonne SARL",
+        "postcode": "67000",
+        "siren": "273065995",
+        "street": "83 boulevard de la Gare",
+        "vat_id": "FR17273065995"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-14",
+      "id": "INV-015",
+      "issue_date": "2026-08-15",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "2778.72",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "926.24",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "2144.85",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2144.85",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "157.73",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "157.73",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0012",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "6097.56",
+      "total_net": "5081.30",
+      "total_vat": "1016.26",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1016.26",
+          "taxable_amount": "5081.30"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999145844355900363757",
+        "name": "Groupe Calimbre EURL",
+        "postcode": "35000",
+        "siren": "863303665",
+        "street": "35 allée du Moulin",
+        "vat_id": "FR46863303665"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-16",
+      "id": "INV-016",
+      "issue_date": "2026-08-17",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "1006.04",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "503.02",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "80.73",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "26.91",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3514.20",
+          "number": 3,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "585.70",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0013",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5513.09",
+      "total_net": "4600.97",
+      "total_vat": "912.12",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "904.05",
+          "taxable_amount": "4520.24"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "8.07",
+          "taxable_amount": "80.73"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999910066140045615907",
+        "name": "Compagnie Valbrune SAS",
+        "postcode": "67000",
+        "siren": "714010618",
+        "street": "74 boulevard Victor Hugo",
+        "vat_id": "FR72714010618"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-17",
+      "id": "INV-017",
+      "issue_date": "2026-08-18",
+      "lines": [
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "1552.45",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1552.45",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0014",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1862.94",
+      "total_net": "1552.45",
+      "total_vat": "310.49",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "310.49",
+          "taxable_amount": "1552.45"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999466292500520518527",
+        "name": "Agence Ostrevan EURL",
+        "postcode": "33000",
+        "siren": "291579209",
+        "street": "57 place Victor Hugo",
+        "vat_id": "FR78291579209"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-18",
+      "id": "INV-018",
+      "issue_date": "2026-08-19",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1972.40",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1972.40",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0015",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2366.88",
+      "total_net": "1972.40",
+      "total_vat": "394.48",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "394.48",
+          "taxable_amount": "1972.40"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999626833257692085345",
+        "name": "Groupe Sauvelin SA",
+        "postcode": "34000",
+        "siren": "851297267",
+        "street": "113 rue Pasteur",
+        "vat_id": "FR56851297267"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-18",
+      "id": "INV-019",
+      "issue_date": "2026-08-19",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1124.41",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1124.41",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0016",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1349.29",
+      "total_net": "1124.41",
+      "total_vat": "224.88",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "224.88",
+          "taxable_amount": "1124.41"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-18",
+      "id": "INV-020",
+      "issue_date": "2026-08-19",
+      "lines": [
+        {
+          "description": "Licence logicielle annuelle",
+          "net_amount": "1200.65",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1200.65",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "130.52",
+          "number": 2,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "32.63",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "695.16",
+          "number": 3,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "77.24",
+          "vat_rate": "5.5"
+        }
+      ],
+      "number": "FC000248",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Marseille",
+        "country": "FR",
+        "iban": "FR7699999856048782959703390",
+        "name": "Ateliers Gervalon SAS",
+        "postcode": "13002",
+        "siren": "516688090",
+        "street": "62 boulevard Jean Jaurès",
+        "vat_id": "FR14516688090"
+      },
+      "total_gross": "2317.74",
+      "total_net": "2026.33",
+      "total_vat": "291.41",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "240.13",
+          "taxable_amount": "1200.65"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "13.05",
+          "taxable_amount": "130.52"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "38.23",
+          "taxable_amount": "695.16"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-19",
+      "id": "INV-021",
+      "issue_date": "2026-08-20",
+      "lines": [
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "1564.65",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "521.55",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "346.56",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "115.52",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Licence logicielle annuelle",
+          "net_amount": "497.98",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "497.98",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "2026/0424",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999447183088363421247",
+        "name": "Atelier Lussigny SA",
+        "postcode": "67000",
+        "siren": "701052870",
+        "street": "125 boulevard des Écoles",
+        "vat_id": "FR63701052870"
+      },
+      "total_gross": "2891.03",
+      "total_net": "2409.19",
+      "total_vat": "481.84",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "481.84",
+          "taxable_amount": "2409.19"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999412303620701414634",
+        "name": "Comptoir Gravonne SARL",
+        "postcode": "67000",
+        "siren": "273065995",
+        "street": "83 boulevard de la Gare",
+        "vat_id": "FR17273065995"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-20",
+      "id": "INV-022",
+      "issue_date": "2026-08-21",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "478.20",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "159.40",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1300.59",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1300.59",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "195.20",
+          "number": 3,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "39.04",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0017",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2349.27",
+      "total_net": "1973.99",
+      "total_vat": "375.28",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "355.76",
+          "taxable_amount": "1778.79"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "19.52",
+          "taxable_amount": "195.20"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Dijon",
+        "country": "FR",
+        "iban": "FR7699999238897893224024657",
+        "name": "Cabinet Hautrive SASU",
+        "postcode": "21000",
+        "siren": "498133719",
+        "street": "39 rue des Tanneurs",
+        "vat_id": "FR60498133719"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-20",
+      "id": "INV-023",
+      "issue_date": "2026-08-21",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "389.70",
+          "number": 1,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "43.30",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3693.34",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3693.34",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0018",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "4860.68",
+      "total_net": "4083.04",
+      "total_vat": "777.64",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "738.67",
+          "taxable_amount": "3693.34"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "38.97",
+          "taxable_amount": "389.70"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-22",
+      "id": "INV-024",
+      "issue_date": "2026-08-23",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "65.12",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "C62",
+          "unit_price": "32.56",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "650.29",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "650.29",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "437.29",
+          "number": 3,
+          "quantity": "7",
+          "unit_code": "C62",
+          "unit_price": "62.47",
+          "vat_rate": "5.5"
+        }
+      ],
+      "number": "FC000249",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Marseille",
+        "country": "FR",
+        "iban": "FR7699999856048782959703390",
+        "name": "Ateliers Gervalon SAS",
+        "postcode": "13002",
+        "siren": "516688090",
+        "street": "62 boulevard Jean Jaurès",
+        "vat_id": "FR14516688090"
+      },
+      "total_gross": "1313.32",
+      "total_net": "1152.70",
+      "total_vat": "160.62",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "130.06",
+          "taxable_amount": "650.29"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "6.51",
+          "taxable_amount": "65.12"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "24.05",
+          "taxable_amount": "437.29"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-22",
+      "id": "INV-025",
+      "issue_date": "2026-08-23",
+      "lines": [
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "157.68",
+          "number": 1,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "39.42",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "1064.14",
+          "number": 2,
+          "quantity": "7",
+          "unit_code": "C62",
+          "unit_price": "152.02",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "2026/0680",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999030108850701289030",
+        "name": "Cabinet Termanon SA",
+        "postcode": "33000",
+        "siren": "997746391",
+        "street": "78 allée des Tanneurs",
+        "vat_id": "FR90997746391"
+      },
+      "total_gross": "1466.18",
+      "total_net": "1221.82",
+      "total_vat": "244.36",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "244.36",
+          "taxable_amount": "1221.82"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999543804187377268643",
+        "name": "Groupe Roquelin SARL",
+        "postcode": "67000",
+        "siren": "407120591",
+        "street": "27 impasse des Écoles",
+        "vat_id": "FR59407120591"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-23",
+      "id": "INV-026",
+      "issue_date": "2026-08-24",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "23.41",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "23.41",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0019",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "25.75",
+      "total_net": "23.41",
+      "total_vat": "2.34",
+      "vat": [
+        {
+          "rate": "10",
+          "tax_amount": "2.34",
+          "taxable_amount": "23.41"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999896761558311185197",
+        "name": "Laboratoire Sablonne SARL",
+        "postcode": "44000",
+        "siren": "795239490",
+        "street": "56 place des Lilas",
+        "vat_id": "FR87795239490"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-25",
+      "id": "INV-027",
+      "issue_date": "2026-08-26",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1298.46",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1298.46",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "5851.83",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "5851.83",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "136.15",
+          "number": 3,
+          "quantity": "7",
+          "unit_code": "C62",
+          "unit_price": "19.45",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "507.09",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "507.09",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0020",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "9338.63",
+      "total_net": "7793.53",
+      "total_vat": "1545.10",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1531.48",
+          "taxable_amount": "7657.38"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "13.62",
+          "taxable_amount": "136.15"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Dijon",
+        "country": "FR",
+        "iban": "FR7699999238897893224024657",
+        "name": "Cabinet Hautrive SASU",
+        "postcode": "21000",
+        "siren": "498133719",
+        "street": "39 rue des Tanneurs",
+        "vat_id": "FR60498133719"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-26",
+      "id": "INV-028",
+      "issue_date": "2026-08-27",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "757.29",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "757.29",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "373.56",
+          "number": 2,
+          "quantity": "12",
+          "unit_code": "C62",
+          "unit_price": "31.13",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Développement logiciel",
+          "net_amount": "780.68",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "780.68",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0021",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2256.48",
+      "total_net": "1911.53",
+      "total_vat": "344.95",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "307.59",
+          "taxable_amount": "1537.97"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "37.36",
+          "taxable_amount": "373.56"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999291785924604276712",
+        "name": "Ateliers Fendrel EURL",
+        "postcode": "35000",
+        "siren": "110136983",
+        "street": "29 allée du Marché",
+        "vat_id": "FR55110136983"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-26",
+      "id": "INV-029",
+      "issue_date": "2026-08-27",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3211.68",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "535.28",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "1538.24",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1538.24",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "3033.75",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "1011.25",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "6605.68",
+          "number": 4,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "825.71",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0022",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "17267.22",
+      "total_net": "14389.35",
+      "total_vat": "2877.87",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2877.87",
+          "taxable_amount": "14389.35"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-09-26",
+      "id": "INV-030",
+      "issue_date": "2026-08-27",
+      "lines": [
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "7275.51",
+          "number": 1,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "661.41",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "29.34",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "29.34",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "732.44",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "366.22",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "2026/0425",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999447183088363421247",
+        "name": "Atelier Lussigny SA",
+        "postcode": "67000",
+        "siren": "701052870",
+        "street": "125 boulevard des Écoles",
+        "vat_id": "FR63701052870"
+      },
+      "total_gross": "9640.49",
+      "total_net": "8037.29",
+      "total_vat": "1603.20",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1601.59",
+          "taxable_amount": "8007.95"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "1.61",
+          "taxable_amount": "29.34"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Tours",
+        "country": "FR",
+        "iban": "FR7699999183455602310991205",
+        "name": "Groupe Orbessan SAS",
+        "postcode": "37000",
+        "siren": "337352447",
+        "street": "118 allée Pasteur",
+        "vat_id": "FR93337352447"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-27",
+      "id": "INV-031",
+      "issue_date": "2026-08-28",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "119.86",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "59.93",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0023",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "143.83",
+      "total_net": "119.86",
+      "total_vat": "23.97",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "23.97",
+          "taxable_amount": "119.86"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999910066140045615907",
+        "name": "Compagnie Valbrune SAS",
+        "postcode": "67000",
+        "siren": "714010618",
+        "street": "74 boulevard Victor Hugo",
+        "vat_id": "FR72714010618"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-27",
+      "id": "INV-032",
+      "issue_date": "2026-08-28",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1430.31",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1430.31",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0024",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1716.37",
+      "total_net": "1430.31",
+      "total_vat": "286.06",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "286.06",
+          "taxable_amount": "1430.31"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-27",
+      "id": "INV-033",
+      "issue_date": "2026-08-28",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "593.02",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "296.51",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "207.36",
+          "number": 2,
+          "quantity": "6",
+          "unit_code": "C62",
+          "unit_price": "34.56",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0025",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "939.72",
+      "total_net": "800.38",
+      "total_vat": "139.34",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "118.60",
+          "taxable_amount": "593.02"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "20.74",
+          "taxable_amount": "207.36"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999405768327408733067",
+        "name": "Fabrique Ferrandiere SARL",
+        "postcode": "31000",
+        "siren": "589842509",
+        "street": "136 allée du Moulin",
+        "vat_id": "FR92589842509"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-27",
+      "id": "INV-034",
+      "issue_date": "2026-08-28",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "1584.69",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "1584.69",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0026",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1901.63",
+      "total_net": "1584.69",
+      "total_vat": "316.94",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "316.94",
+          "taxable_amount": "1584.69"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Lyon",
+        "country": "FR",
+        "iban": "FR7699999094201925054423004",
+        "name": "Maison Montclarin SASU",
+        "postcode": "69003",
+        "siren": "996948501",
+        "street": "35 avenue des Peupliers",
+        "vat_id": "FR89996948501"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-28",
+      "id": "INV-035",
+      "issue_date": "2026-08-29",
+      "lines": [
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3855.01",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3855.01",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0027",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "4626.01",
+      "total_net": "3855.01",
+      "total_vat": "771.00",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "771.00",
+          "taxable_amount": "3855.01"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999535203650261759027",
+        "name": "Cabinet Aubrelin SAS",
+        "postcode": "34000",
+        "siren": "600877583",
+        "street": "113 avenue des Lilas",
+        "vat_id": "FR87600877583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-29",
+      "id": "INV-036",
+      "issue_date": "2026-08-30",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "543.52",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "271.76",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "482.04",
+          "number": 2,
+          "quantity": "12",
+          "unit_code": "C62",
+          "unit_price": "40.17",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "471.66",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "235.83",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "4741.16",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "4741.16",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0028",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "7437.85",
+      "total_net": "6238.38",
+      "total_vat": "1199.47",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1151.27",
+          "taxable_amount": "5756.34"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "48.20",
+          "taxable_amount": "482.04"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999412303620701414634",
+        "name": "Comptoir Gravonne SARL",
+        "postcode": "67000",
+        "siren": "273065995",
+        "street": "83 boulevard de la Gare",
+        "vat_id": "FR17273065995"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-09-29",
+      "id": "INV-037",
+      "issue_date": "2026-08-30",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "2984.04",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "994.68",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "1871.12",
+          "number": 2,
+          "quantity": "4",
+          "unit_code": "DAY",
+          "unit_price": "467.78",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "71.94",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "C62",
+          "unit_price": "35.97",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "5699.89",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "5699.89",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0029",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "12745.19",
+      "total_net": "10626.99",
+      "total_vat": "2118.20",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2111.01",
+          "taxable_amount": "10555.05"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "7.19",
+          "taxable_amount": "71.94"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Tours",
+        "country": "FR",
+        "iban": "FR7699999183455602310991205",
+        "name": "Groupe Orbessan SAS",
+        "postcode": "37000",
+        "siren": "337352447",
+        "street": "118 allée Pasteur",
+        "vat_id": "FR93337352447"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-02",
+      "id": "INV-038",
+      "issue_date": "2026-09-02",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3393.25",
+          "number": 1,
+          "quantity": "5",
+          "unit_code": "DAY",
+          "unit_price": "678.65",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0030",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "4071.90",
+      "total_net": "3393.25",
+      "total_vat": "678.65",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "678.65",
+          "taxable_amount": "3393.25"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-03",
+      "id": "INV-039",
+      "issue_date": "2026-09-03",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "107.84",
+          "number": 1,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "26.96",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "126.22",
+          "number": 2,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "63.11",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "INV-00245",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Paris",
+        "country": "FR",
+        "iban": "FR7699999267786875246990675",
+        "name": "Groupe Pradeval SARL",
+        "postcode": "75011",
+        "siren": "299399386",
+        "street": "79 boulevard des Lilas",
+        "vat_id": "FR92299399386"
+      },
+      "total_gross": "270.08",
+      "total_net": "234.06",
+      "total_vat": "36.02",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "25.24",
+          "taxable_amount": "126.22"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "10.78",
+          "taxable_amount": "107.84"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Dijon",
+        "country": "FR",
+        "iban": "FR7699999238897893224024657",
+        "name": "Cabinet Hautrive SASU",
+        "postcode": "21000",
+        "siren": "498133719",
+        "street": "39 rue des Tanneurs",
+        "vat_id": "FR60498133719"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-04",
+      "id": "INV-040",
+      "issue_date": "2026-09-04",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "2744.52",
+          "number": 1,
+          "quantity": "4",
+          "unit_code": "DAY",
+          "unit_price": "686.13",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "70.16",
+          "number": 2,
+          "quantity": "2",
+          "unit_code": "C62",
+          "unit_price": "35.08",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0031",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "3370.60",
+      "total_net": "2814.68",
+      "total_vat": "555.92",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "548.90",
+          "taxable_amount": "2744.52"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "7.02",
+          "taxable_amount": "70.16"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999910066140045615907",
+        "name": "Compagnie Valbrune SAS",
+        "postcode": "67000",
+        "siren": "714010618",
+        "street": "74 boulevard Victor Hugo",
+        "vat_id": "FR72714010618"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-05",
+      "id": "INV-041",
+      "issue_date": "2026-09-05",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "700.84",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "700.84",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0032",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "841.01",
+      "total_net": "700.84",
+      "total_vat": "140.17",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "140.17",
+          "taxable_amount": "700.84"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-05",
+      "id": "INV-042",
+      "issue_date": "2026-09-05",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "41.49",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "41.49",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "353.66",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "353.66",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "98.31",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "32.77",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "5607.36",
+          "number": 4,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "623.04",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "2026/0426",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999447183088363421247",
+        "name": "Atelier Lussigny SA",
+        "postcode": "67000",
+        "siren": "701052870",
+        "street": "125 boulevard des Écoles",
+        "vat_id": "FR63701052870"
+      },
+      "total_gross": "7305.13",
+      "total_net": "6100.82",
+      "total_vat": "1204.31",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1192.20",
+          "taxable_amount": "5961.02"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "9.83",
+          "taxable_amount": "98.31"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "2.28",
+          "taxable_amount": "41.49"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999626833257692085345",
+        "name": "Groupe Sauvelin SA",
+        "postcode": "34000",
+        "siren": "851297267",
+        "street": "113 rue Pasteur",
+        "vat_id": "FR56851297267"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-06",
+      "id": "INV-043",
+      "issue_date": "2026-09-06",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "479.27",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "479.27",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0033",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "575.12",
+      "total_net": "479.27",
+      "total_vat": "95.85",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "95.85",
+          "taxable_amount": "479.27"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-06",
+      "id": "INV-044",
+      "issue_date": "2026-09-06",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "197.55",
+          "number": 1,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "39.51",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "348.30",
+          "number": 2,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "38.70",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "146.84",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "73.42",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "498.14",
+          "number": 4,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "249.07",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "INV-00574",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lyon",
+        "country": "FR",
+        "iban": "FR7699999006687907403686017",
+        "name": "Maison Lorvane SA",
+        "postcode": "69003",
+        "siren": "264761479",
+        "street": "136 boulevard des Peupliers",
+        "vat_id": "FR46264761479"
+      },
+      "total_gross": "1409.25",
+      "total_net": "1190.83",
+      "total_vat": "218.42",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "198.66",
+          "taxable_amount": "993.28"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "19.76",
+          "taxable_amount": "197.55"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999291785924604276712",
+        "name": "Ateliers Fendrel EURL",
+        "postcode": "35000",
+        "siren": "110136983",
+        "street": "29 allée du Marché",
+        "vat_id": "FR55110136983"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-06",
+      "id": "INV-045",
+      "issue_date": "2026-09-06",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "2357.56",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "1178.78",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "1663.97",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1663.97",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "464.54",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "232.27",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0034",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5383.28",
+      "total_net": "4486.07",
+      "total_vat": "897.21",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "897.21",
+          "taxable_amount": "4486.07"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999626833257692085345",
+        "name": "Groupe Sauvelin SA",
+        "postcode": "34000",
+        "siren": "851297267",
+        "street": "113 rue Pasteur",
+        "vat_id": "FR56851297267"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-06",
+      "id": "INV-046",
+      "issue_date": "2026-09-06",
+      "lines": [
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "4213.29",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "4213.29",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0035",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5055.95",
+      "total_net": "4213.29",
+      "total_vat": "842.66",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "842.66",
+          "taxable_amount": "4213.29"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999145844355900363757",
+        "name": "Groupe Calimbre EURL",
+        "postcode": "35000",
+        "siren": "863303665",
+        "street": "35 allée du Moulin",
+        "vat_id": "FR46863303665"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-07",
+      "id": "INV-047",
+      "issue_date": "2026-09-07",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "3308.40",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "551.40",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "65.32",
+          "number": 2,
+          "quantity": "2",
+          "unit_code": "C62",
+          "unit_price": "32.66",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "357.44",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "357.44",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0036",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "4470.86",
+      "total_net": "3731.16",
+      "total_vat": "739.70",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "733.17",
+          "taxable_amount": "3665.84"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "6.53",
+          "taxable_amount": "65.32"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999212876940147896575",
+        "name": "Groupe Isarde SARL",
+        "postcode": "44000",
+        "siren": "674470240",
+        "street": "109 boulevard Victor Hugo",
+        "vat_id": "FR44674470240"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-07",
+      "id": "INV-048",
+      "issue_date": "2026-09-07",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1672.99",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1672.99",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0037",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2007.59",
+      "total_net": "1672.99",
+      "total_vat": "334.60",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "334.60",
+          "taxable_amount": "1672.99"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999910066140045615907",
+        "name": "Compagnie Valbrune SAS",
+        "postcode": "67000",
+        "siren": "714010618",
+        "street": "74 boulevard Victor Hugo",
+        "vat_id": "FR72714010618"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-10",
+      "id": "INV-049",
+      "issue_date": "2026-09-10",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "2450.37",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2450.37",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "2552.00",
+          "number": 2,
+          "quantity": "5",
+          "unit_code": "DAY",
+          "unit_price": "510.40",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0038",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "6002.84",
+      "total_net": "5002.37",
+      "total_vat": "1000.47",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1000.47",
+          "taxable_amount": "5002.37"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Dijon",
+        "country": "FR",
+        "iban": "FR7699999238897893224024657",
+        "name": "Cabinet Hautrive SASU",
+        "postcode": "21000",
+        "siren": "498133719",
+        "street": "39 rue des Tanneurs",
+        "vat_id": "FR60498133719"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-13",
+      "id": "INV-050",
+      "issue_date": "2026-09-13",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "1172.66",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "586.33",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "678.87",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "678.87",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0039",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2221.84",
+      "total_net": "1851.53",
+      "total_vat": "370.31",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "370.31",
+          "taxable_amount": "1851.53"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999562443824952177554",
+        "name": "Studio Quillery SAS",
+        "postcode": "31000",
+        "siren": "235954583",
+        "street": "7 place de la République",
+        "vat_id": "FR53235954583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-13",
+      "id": "INV-051",
+      "issue_date": "2026-09-13",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "13267.52",
+          "number": 1,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "1658.44",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "4796.24",
+          "number": 2,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "599.53",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1365.07",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1365.07",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0040",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "23314.60",
+      "total_net": "19428.83",
+      "total_vat": "3885.77",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "3885.77",
+          "taxable_amount": "19428.83"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-15",
+      "id": "INV-052",
+      "issue_date": "2026-09-15",
+      "lines": [
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "2017.62",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "672.54",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "83.72",
+          "number": 2,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "20.93",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "456.30",
+          "number": 3,
+          "quantity": "6",
+          "unit_code": "C62",
+          "unit_price": "76.05",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "740.91",
+          "number": 4,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "246.97",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FC000511",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lyon",
+        "country": "FR",
+        "iban": "FR7699999808721376575239687",
+        "name": "Maison Verdalis SAS",
+        "postcode": "69003",
+        "siren": "223385121",
+        "street": "63 avenue de la Gare",
+        "vat_id": "FR29223385121"
+      },
+      "total_gross": "3883.73",
+      "total_net": "3298.55",
+      "total_vat": "585.18",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "551.71",
+          "taxable_amount": "2758.53"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "8.37",
+          "taxable_amount": "83.72"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "25.10",
+          "taxable_amount": "456.30"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999562443824952177554",
+        "name": "Studio Quillery SAS",
+        "postcode": "31000",
+        "siren": "235954583",
+        "street": "7 place de la République",
+        "vat_id": "FR53235954583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-15",
+      "id": "INV-053",
+      "issue_date": "2026-09-15",
+      "lines": [
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3109.09",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3109.09",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0041",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "3730.91",
+      "total_net": "3109.09",
+      "total_vat": "621.82",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "621.82",
+          "taxable_amount": "3109.09"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999466292500520518527",
+        "name": "Agence Ostrevan EURL",
+        "postcode": "33000",
+        "siren": "291579209",
+        "street": "57 place Victor Hugo",
+        "vat_id": "FR78291579209"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-17",
+      "id": "INV-054",
+      "issue_date": "2026-09-17",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "1586.40",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "793.20",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "1188.57",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "396.19",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "60.04",
+          "number": 3,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "15.01",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0042",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "3396.00",
+      "total_net": "2835.01",
+      "total_vat": "560.99",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "554.99",
+          "taxable_amount": "2774.97"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "6.00",
+          "taxable_amount": "60.04"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-17",
+      "id": "INV-055",
+      "issue_date": "2026-09-17",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "426.58",
+          "number": 1,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "38.78",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Licence logicielle annuelle",
+          "net_amount": "956.81",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "956.81",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "F2026-870",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lille",
+        "country": "FR",
+        "iban": "FR7699999190159973018223117",
+        "name": "Compagnie Jarlemont EURL",
+        "postcode": "59000",
+        "siren": "856002340",
+        "street": "6 allée Jean Jaurès",
+        "vat_id": "FR29856002340"
+      },
+      "total_gross": "1617.41",
+      "total_net": "1383.39",
+      "total_vat": "234.02",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "191.36",
+          "taxable_amount": "956.81"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "42.66",
+          "taxable_amount": "426.58"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-17",
+      "id": "INV-056",
+      "issue_date": "2026-09-17",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "28.81",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "28.81",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "1237.05",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "412.35",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "272.22",
+          "number": 3,
+          "quantity": "6",
+          "unit_code": "C62",
+          "unit_price": "45.37",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "276.35",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "276.35",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "202600059",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999607132238256358514",
+        "name": "Ateliers Mirandol SAS",
+        "postcode": "35000",
+        "siren": "453631558",
+        "street": "114 place de la République",
+        "vat_id": "FR12453631558"
+      },
+      "total_gross": "2134.96",
+      "total_net": "1814.43",
+      "total_vat": "320.53",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "302.68",
+          "taxable_amount": "1513.40"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "2.88",
+          "taxable_amount": "28.81"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "14.97",
+          "taxable_amount": "272.22"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-17",
+      "id": "INV-057",
+      "issue_date": "2026-09-17",
+      "lines": [
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "771.00",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "385.50",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "341.60",
+          "number": 2,
+          "quantity": "8",
+          "unit_code": "C62",
+          "unit_price": "42.70",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "53.72",
+          "number": 3,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "13.43",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "202600060",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999607132238256358514",
+        "name": "Ateliers Mirandol SAS",
+        "postcode": "35000",
+        "siren": "453631558",
+        "street": "114 place de la République",
+        "vat_id": "FR12453631558"
+      },
+      "total_gross": "1394.21",
+      "total_net": "1166.32",
+      "total_vat": "227.89",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "222.52",
+          "taxable_amount": "1112.60"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "5.37",
+          "taxable_amount": "53.72"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-18",
+      "id": "INV-058",
+      "issue_date": "2026-09-18",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "117.16",
+          "number": 1,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "29.29",
+          "vat_rate": "5.5"
+        }
+      ],
+      "number": "202600061",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999607132238256358514",
+        "name": "Ateliers Mirandol SAS",
+        "postcode": "35000",
+        "siren": "453631558",
+        "street": "114 place de la République",
+        "vat_id": "FR12453631558"
+      },
+      "total_gross": "123.60",
+      "total_net": "117.16",
+      "total_vat": "6.44",
+      "vat": [
+        {
+          "rate": "5.5",
+          "tax_amount": "6.44",
+          "taxable_amount": "117.16"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999212876940147896575",
+        "name": "Groupe Isarde SARL",
+        "postcode": "44000",
+        "siren": "674470240",
+        "street": "109 boulevard Victor Hugo",
+        "vat_id": "FR44674470240"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-20",
+      "id": "INV-059",
+      "issue_date": "2026-09-20",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "2388.42",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2388.42",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "1370.76",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "456.92",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0043",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "4511.02",
+      "total_net": "3759.18",
+      "total_vat": "751.84",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "751.84",
+          "taxable_amount": "3759.18"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-10-21",
+      "id": "INV-060",
+      "issue_date": "2026-09-21",
+      "lines": [
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "2324.52",
+          "number": 1,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "211.32",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Licence logicielle annuelle",
+          "net_amount": "1127.10",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1127.10",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "278.52",
+          "number": 3,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "25.32",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "649.07",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "649.07",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "F2026-557",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lyon",
+        "country": "FR",
+        "iban": "FR7699999745953441780837381",
+        "name": "Cabinet Castelmor SARL",
+        "postcode": "69003",
+        "siren": "606843936",
+        "street": "70 impasse de la Gare",
+        "vat_id": "FR27606843936"
+      },
+      "total_gross": "5214.67",
+      "total_net": "4379.21",
+      "total_vat": "835.46",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "820.14",
+          "taxable_amount": "4100.69"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "15.32",
+          "taxable_amount": "278.52"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999466292500520518527",
+        "name": "Agence Ostrevan EURL",
+        "postcode": "33000",
+        "siren": "291579209",
+        "street": "57 place Victor Hugo",
+        "vat_id": "FR78291579209"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-23",
+      "id": "INV-061",
+      "issue_date": "2026-09-23",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "740.56",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "370.28",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0044",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "888.67",
+      "total_net": "740.56",
+      "total_vat": "148.11",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "148.11",
+          "taxable_amount": "740.56"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999562443824952177554",
+        "name": "Studio Quillery SAS",
+        "postcode": "31000",
+        "siren": "235954583",
+        "street": "7 place de la République",
+        "vat_id": "FR53235954583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-23",
+      "id": "INV-062",
+      "issue_date": "2026-09-23",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "83.10",
+          "number": 1,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "16.62",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0045",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "91.41",
+      "total_net": "83.10",
+      "total_vat": "8.31",
+      "vat": [
+        {
+          "rate": "10",
+          "tax_amount": "8.31",
+          "taxable_amount": "83.10"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999896761558311185197",
+        "name": "Laboratoire Sablonne SARL",
+        "postcode": "44000",
+        "siren": "795239490",
+        "street": "56 place des Lilas",
+        "vat_id": "FR87795239490"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-25",
+      "id": "INV-063",
+      "issue_date": "2026-09-25",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "230.01",
+          "number": 1,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "20.91",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0046",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "253.01",
+      "total_net": "230.01",
+      "total_vat": "23.00",
+      "vat": [
+        {
+          "rate": "10",
+          "tax_amount": "23.00",
+          "taxable_amount": "230.01"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999557984764624537112",
+        "name": "Studio Kervagan SAS",
+        "postcode": "44000",
+        "siren": "771267952",
+        "street": "79 allée du Marché",
+        "vat_id": "FR12771267952"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-26",
+      "id": "INV-064",
+      "issue_date": "2026-09-26",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1898.88",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1898.88",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3715.64",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3715.64",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0047",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "6737.42",
+      "total_net": "5614.52",
+      "total_vat": "1122.90",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1122.90",
+          "taxable_amount": "5614.52"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999145844355900363757",
+        "name": "Groupe Calimbre EURL",
+        "postcode": "35000",
+        "siren": "863303665",
+        "street": "35 allée du Moulin",
+        "vat_id": "FR46863303665"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-27",
+      "id": "INV-065",
+      "issue_date": "2026-09-27",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3539.60",
+          "number": 1,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "442.45",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "2259.72",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "753.24",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "1106.91",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "368.97",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "11606.49",
+          "number": 4,
+          "quantity": "7",
+          "unit_code": "DAY",
+          "unit_price": "1658.07",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0048",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "22215.26",
+      "total_net": "18512.72",
+      "total_vat": "3702.54",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "3702.54",
+          "taxable_amount": "18512.72"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999405768327408733067",
+        "name": "Fabrique Ferrandiere SARL",
+        "postcode": "31000",
+        "siren": "589842509",
+        "street": "136 allée du Moulin",
+        "vat_id": "FR92589842509"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-27",
+      "id": "INV-066",
+      "issue_date": "2026-09-27",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "1799.58",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "1799.58",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "5476.88",
+          "number": 2,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "684.61",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "719.01",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "239.67",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "891.96",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "891.96",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0049",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "10664.92",
+      "total_net": "8887.43",
+      "total_vat": "1777.49",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1777.49",
+          "taxable_amount": "8887.43"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999405768327408733067",
+        "name": "Fabrique Ferrandiere SARL",
+        "postcode": "31000",
+        "siren": "589842509",
+        "street": "136 allée du Moulin",
+        "vat_id": "FR92589842509"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-28",
+      "id": "INV-067",
+      "issue_date": "2026-09-28",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "1584.69",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "1584.69",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0050",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1901.63",
+      "total_net": "1584.69",
+      "total_vat": "316.94",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "316.94",
+          "taxable_amount": "1584.69"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Dijon",
+        "country": "FR",
+        "iban": "FR7699999238897893224024657",
+        "name": "Cabinet Hautrive SASU",
+        "postcode": "21000",
+        "siren": "498133719",
+        "street": "39 rue des Tanneurs",
+        "vat_id": "FR60498133719"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-29",
+      "id": "INV-068",
+      "issue_date": "2026-09-29",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "161.50",
+          "number": 1,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "32.30",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "4604.22",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "4604.22",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0051",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5702.71",
+      "total_net": "4765.72",
+      "total_vat": "936.99",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "920.84",
+          "taxable_amount": "4604.22"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "16.15",
+          "taxable_amount": "161.50"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999626833257692085345",
+        "name": "Groupe Sauvelin SA",
+        "postcode": "34000",
+        "siren": "851297267",
+        "street": "113 rue Pasteur",
+        "vat_id": "FR56851297267"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-10-30",
+      "id": "INV-069",
+      "issue_date": "2026-09-30",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "1636.41",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "545.47",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0052",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1963.69",
+      "total_net": "1636.41",
+      "total_vat": "327.28",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "327.28",
+          "taxable_amount": "1636.41"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999543804187377268643",
+        "name": "Groupe Roquelin SARL",
+        "postcode": "67000",
+        "siren": "407120591",
+        "street": "27 impasse des Écoles",
+        "vat_id": "FR59407120591"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-03",
+      "id": "INV-070",
+      "issue_date": "2026-10-04",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "2613.44",
+          "number": 1,
+          "quantity": "4",
+          "unit_code": "DAY",
+          "unit_price": "653.36",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3286.38",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3286.38",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3318.00",
+          "number": 3,
+          "quantity": "7",
+          "unit_code": "DAY",
+          "unit_price": "474.00",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "543.99",
+          "number": 4,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "181.33",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0053",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "11714.17",
+      "total_net": "9761.81",
+      "total_vat": "1952.36",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1952.36",
+          "taxable_amount": "9761.81"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-06",
+      "id": "INV-071",
+      "issue_date": "2026-10-07",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "439.01",
+          "number": 1,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "39.91",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "291.84",
+          "number": 2,
+          "quantity": "8",
+          "unit_code": "C62",
+          "unit_price": "36.48",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Licence logicielle annuelle",
+          "net_amount": "244.30",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "244.30",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "F2026-871",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lille",
+        "country": "FR",
+        "iban": "FR7699999190159973018223117",
+        "name": "Compagnie Jarlemont EURL",
+        "postcode": "59000",
+        "siren": "856002340",
+        "street": "6 allée Jean Jaurès",
+        "vat_id": "FR29856002340"
+      },
+      "total_gross": "1126.28",
+      "total_net": "975.15",
+      "total_vat": "151.13",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "107.23",
+          "taxable_amount": "536.14"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "43.90",
+          "taxable_amount": "439.01"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999212876940147896575",
+        "name": "Groupe Isarde SARL",
+        "postcode": "44000",
+        "siren": "674470240",
+        "street": "109 boulevard Victor Hugo",
+        "vat_id": "FR44674470240"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-06",
+      "id": "INV-072",
+      "issue_date": "2026-10-07",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "4014.96",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "669.16",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "182.90",
+          "number": 2,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "36.58",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "6656.04",
+          "number": 3,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "1109.34",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "223.22",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "223.22",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0054",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "13274.25",
+      "total_net": "11077.12",
+      "total_vat": "2197.13",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2178.84",
+          "taxable_amount": "10894.22"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "18.29",
+          "taxable_amount": "182.90"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Nantes",
+        "country": "FR",
+        "iban": "FR7699999896761558311185197",
+        "name": "Laboratoire Sablonne SARL",
+        "postcode": "44000",
+        "siren": "795239490",
+        "street": "56 place des Lilas",
+        "vat_id": "FR87795239490"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-06",
+      "id": "INV-073",
+      "issue_date": "2026-10-07",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "165.06",
+          "number": 1,
+          "quantity": "7",
+          "unit_code": "C62",
+          "unit_price": "23.58",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "10469.55",
+          "number": 2,
+          "quantity": "7",
+          "unit_code": "DAY",
+          "unit_price": "1495.65",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "135.07",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "135.07",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0055",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "12907.11",
+      "total_net": "10769.68",
+      "total_vat": "2137.43",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2120.92",
+          "taxable_amount": "10604.62"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "16.51",
+          "taxable_amount": "165.06"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999405768327408733067",
+        "name": "Fabrique Ferrandiere SARL",
+        "postcode": "31000",
+        "siren": "589842509",
+        "street": "136 allée du Moulin",
+        "vat_id": "FR92589842509"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-06",
+      "id": "INV-074",
+      "issue_date": "2026-10-07",
+      "lines": [
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "4434.24",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "4434.24",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "121.05",
+          "number": 2,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "24.21",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "2490.75",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "830.25",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0056",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "8443.15",
+      "total_net": "7046.04",
+      "total_vat": "1397.11",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1385.00",
+          "taxable_amount": "6924.99"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "12.11",
+          "taxable_amount": "121.05"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-07",
+      "id": "INV-075",
+      "issue_date": "2026-10-08",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "328.72",
+          "number": 1,
+          "quantity": "8",
+          "unit_code": "C62",
+          "unit_price": "41.09",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "200.55",
+          "number": 2,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "40.11",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "INV-00246",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Paris",
+        "country": "FR",
+        "iban": "FR7699999267786875246990675",
+        "name": "Groupe Pradeval SARL",
+        "postcode": "75011",
+        "siren": "299399386",
+        "street": "79 boulevard des Lilas",
+        "vat_id": "FR92299399386"
+      },
+      "total_gross": "587.46",
+      "total_net": "529.27",
+      "total_vat": "58.19",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "40.11",
+          "taxable_amount": "200.55"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "18.08",
+          "taxable_amount": "328.72"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999731643319548807469",
+        "name": "Laboratoire Durandeau EURL",
+        "postcode": "33000",
+        "siren": "124013590",
+        "street": "11 boulevard des Écoles",
+        "vat_id": "FR95124013590"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-08",
+      "id": "INV-076",
+      "issue_date": "2026-10-09",
+      "lines": [
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "322.17",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "322.17",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "10780.98",
+          "number": 2,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "1796.83",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "276.72",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "92.24",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "357.90",
+          "number": 4,
+          "quantity": "10",
+          "unit_code": "C62",
+          "unit_price": "35.79",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0057",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "14049.53",
+      "total_net": "11737.77",
+      "total_vat": "2311.76",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2275.97",
+          "taxable_amount": "11379.87"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "35.79",
+          "taxable_amount": "357.90"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999535203650261759027",
+        "name": "Cabinet Aubrelin SAS",
+        "postcode": "34000",
+        "siren": "600877583",
+        "street": "113 avenue des Lilas",
+        "vat_id": "FR87600877583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-08",
+      "id": "INV-077",
+      "issue_date": "2026-10-09",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "189.45",
+          "number": 1,
+          "quantity": "5",
+          "unit_code": "C62",
+          "unit_price": "37.89",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "798.72",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "798.72",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3389.42",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3389.42",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0058",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5234.17",
+      "total_net": "4377.59",
+      "total_vat": "856.58",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "837.63",
+          "taxable_amount": "4188.14"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "18.95",
+          "taxable_amount": "189.45"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-09",
+      "id": "INV-078",
+      "issue_date": "2026-10-10",
+      "lines": [
+        {
+          "description": "Licence logicielle annuelle",
+          "net_amount": "355.27",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "355.27",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "202600488",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999353375826679478380",
+        "name": "Atelier Escalin SA",
+        "postcode": "67000",
+        "siren": "699642872",
+        "street": "4 place des Lilas",
+        "vat_id": "FR45699642872"
+      },
+      "total_gross": "426.32",
+      "total_net": "355.27",
+      "total_vat": "71.05",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "71.05",
+          "taxable_amount": "355.27"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-11",
+      "id": "INV-079",
+      "issue_date": "2026-10-12",
+      "lines": [
+        {
+          "description": "Journée de conseil",
+          "net_amount": "7069.08",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "1178.18",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "129.63",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "43.21",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "1450.68",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "725.34",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "2378.60",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2378.60",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0059",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "13220.62",
+      "total_net": "11027.99",
+      "total_vat": "2192.63",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2179.67",
+          "taxable_amount": "10898.36"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "12.96",
+          "taxable_amount": "129.63"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Tours",
+        "country": "FR",
+        "iban": "FR7699999183455602310991205",
+        "name": "Groupe Orbessan SAS",
+        "postcode": "37000",
+        "siren": "337352447",
+        "street": "118 allée Pasteur",
+        "vat_id": "FR93337352447"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-12",
+      "id": "INV-080",
+      "issue_date": "2026-10-13",
+      "lines": [
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "116.28",
+          "number": 1,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "29.07",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "FA-2026-0060",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "127.91",
+      "total_net": "116.28",
+      "total_vat": "11.63",
+      "vat": [
+        {
+          "rate": "10",
+          "tax_amount": "11.63",
+          "taxable_amount": "116.28"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-13",
+      "id": "INV-081",
+      "issue_date": "2026-10-14",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "114.93",
+          "number": 1,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "12.77",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "2026/0681",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999030108850701289030",
+        "name": "Cabinet Termanon SA",
+        "postcode": "33000",
+        "siren": "997746391",
+        "street": "78 allée des Tanneurs",
+        "vat_id": "FR90997746391"
+      },
+      "total_gross": "126.42",
+      "total_net": "114.93",
+      "total_vat": "11.49",
+      "vat": [
+        {
+          "rate": "10",
+          "tax_amount": "11.49",
+          "taxable_amount": "114.93"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-14",
+      "id": "INV-082",
+      "issue_date": "2026-10-15",
+      "lines": [
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "259.56",
+          "number": 1,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "28.84",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "1014.90",
+          "number": 2,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "338.30",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "7760.97",
+          "number": 3,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "862.33",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "283.83",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "283.83",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "202600489",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999353375826679478380",
+        "name": "Atelier Escalin SA",
+        "postcode": "67000",
+        "siren": "699642872",
+        "street": "4 place des Lilas",
+        "vat_id": "FR45699642872"
+      },
+      "total_gross": "11183.11",
+      "total_net": "9319.26",
+      "total_vat": "1863.85",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1863.85",
+          "taxable_amount": "9319.26"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999291785924604276712",
+        "name": "Ateliers Fendrel EURL",
+        "postcode": "35000",
+        "siren": "110136983",
+        "street": "29 allée du Marché",
+        "vat_id": "FR55110136983"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-15",
+      "id": "INV-083",
+      "issue_date": "2026-10-16",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "246.53",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "246.53",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "5407.76",
+          "number": 2,
+          "quantity": "8",
+          "unit_code": "DAY",
+          "unit_price": "675.97",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "5827.13",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "5827.13",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "930.15",
+          "number": 4,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "310.05",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0061",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "14893.88",
+      "total_net": "12411.57",
+      "total_vat": "2482.31",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2482.31",
+          "taxable_amount": "12411.57"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-15",
+      "id": "INV-084",
+      "issue_date": "2026-10-16",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "491.70",
+          "number": 1,
+          "quantity": "11",
+          "unit_code": "C62",
+          "unit_price": "44.70",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "1592.88",
+          "number": 2,
+          "quantity": "6",
+          "unit_code": "C62",
+          "unit_price": "265.48",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "1349.88",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "449.96",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "353.04",
+          "number": 4,
+          "quantity": "12",
+          "unit_code": "C62",
+          "unit_price": "29.42",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "F2026-558",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lyon",
+        "country": "FR",
+        "iban": "FR7699999745953441780837381",
+        "name": "Cabinet Castelmor SARL",
+        "postcode": "69003",
+        "siren": "606843936",
+        "street": "70 impasse de la Gare",
+        "vat_id": "FR27606843936"
+      },
+      "total_gross": "4438.39",
+      "total_net": "3787.50",
+      "total_vat": "650.89",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "588.55",
+          "taxable_amount": "2942.76"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "35.30",
+          "taxable_amount": "353.04"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "27.04",
+          "taxable_amount": "491.70"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-16",
+      "id": "INV-085",
+      "issue_date": "2026-10-17",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "947.32",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "473.66",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Maquettes d'interface",
+          "net_amount": "1322.33",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1322.33",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "2681.93",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "2681.93",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0062",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "5941.90",
+      "total_net": "4951.58",
+      "total_vat": "990.32",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "990.32",
+          "taxable_amount": "4951.58"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999145844355900363757",
+        "name": "Groupe Calimbre EURL",
+        "postcode": "35000",
+        "siren": "863303665",
+        "street": "35 allée du Moulin",
+        "vat_id": "FR46863303665"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-16",
+      "id": "INV-086",
+      "issue_date": "2026-10-17",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "717.02",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "358.51",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Développement logiciel",
+          "net_amount": "535.70",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "535.70",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0063",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1503.26",
+      "total_net": "1252.72",
+      "total_vat": "250.54",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "250.54",
+          "taxable_amount": "1252.72"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999535203650261759027",
+        "name": "Cabinet Aubrelin SAS",
+        "postcode": "34000",
+        "siren": "600877583",
+        "street": "113 avenue des Lilas",
+        "vat_id": "FR87600877583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-16",
+      "id": "INV-087",
+      "issue_date": "2026-10-17",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "1891.16",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "DAY",
+          "unit_price": "945.58",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0064",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2269.39",
+      "total_net": "1891.16",
+      "total_vat": "378.23",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "378.23",
+          "taxable_amount": "1891.16"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-20",
+      "id": "INV-088",
+      "issue_date": "2026-10-21",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "148.98",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "C62",
+          "unit_price": "49.66",
+          "vat_rate": "5.5"
+        }
+      ],
+      "number": "2026/0682",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999030108850701289030",
+        "name": "Cabinet Termanon SA",
+        "postcode": "33000",
+        "siren": "997746391",
+        "street": "78 allée des Tanneurs",
+        "vat_id": "FR90997746391"
+      },
+      "total_gross": "157.17",
+      "total_net": "148.98",
+      "total_vat": "8.19",
+      "vat": [
+        {
+          "rate": "5.5",
+          "tax_amount": "8.19",
+          "taxable_amount": "148.98"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-22",
+      "id": "INV-089",
+      "issue_date": "2026-10-23",
+      "lines": [
+        {
+          "description": "Ouvrages techniques",
+          "net_amount": "240.12",
+          "number": 1,
+          "quantity": "9",
+          "unit_code": "C62",
+          "unit_price": "26.68",
+          "vat_rate": "5.5"
+        },
+        {
+          "description": "Prestation de nettoyage",
+          "net_amount": "325.11",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "325.11",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "521.08",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "260.54",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "202600490",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999353375826679478380",
+        "name": "Atelier Escalin SA",
+        "postcode": "67000",
+        "siren": "699642872",
+        "street": "4 place des Lilas",
+        "vat_id": "FR45699642872"
+      },
+      "total_gross": "1268.76",
+      "total_net": "1086.31",
+      "total_vat": "182.45",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "169.24",
+          "taxable_amount": "846.19"
+        },
+        {
+          "rate": "5.5",
+          "tax_amount": "13.21",
+          "taxable_amount": "240.12"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999535203650261759027",
+        "name": "Cabinet Aubrelin SAS",
+        "postcode": "34000",
+        "siren": "600877583",
+        "street": "113 avenue des Lilas",
+        "vat_id": "FR87600877583"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-23",
+      "id": "INV-090",
+      "issue_date": "2026-10-24",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "469.46",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "234.73",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "674.14",
+          "number": 2,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "337.07",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "5614.33",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "5614.33",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "5141.58",
+          "number": 4,
+          "quantity": "3",
+          "unit_code": "DAY",
+          "unit_price": "1713.86",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0065",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "14279.41",
+      "total_net": "11899.51",
+      "total_vat": "2379.90",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2379.90",
+          "taxable_amount": "11899.51"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-11-25",
+      "id": "INV-091",
+      "issue_date": "2026-10-26",
+      "lines": [
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "207.62",
+          "number": 1,
+          "quantity": "7",
+          "unit_code": "C62",
+          "unit_price": "29.66",
+          "vat_rate": "10"
+        }
+      ],
+      "number": "F2026-872",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Lille",
+        "country": "FR",
+        "iban": "FR7699999190159973018223117",
+        "name": "Compagnie Jarlemont EURL",
+        "postcode": "59000",
+        "siren": "856002340",
+        "street": "6 allée Jean Jaurès",
+        "vat_id": "FR29856002340"
+      },
+      "total_gross": "228.38",
+      "total_net": "207.62",
+      "total_vat": "20.76",
+      "vat": [
+        {
+          "rate": "10",
+          "tax_amount": "20.76",
+          "taxable_amount": "207.62"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Toulouse",
+        "country": "FR",
+        "iban": "FR7699999405768327408733067",
+        "name": "Fabrique Ferrandiere SARL",
+        "postcode": "31000",
+        "siren": "589842509",
+        "street": "136 allée du Moulin",
+        "vat_id": "FR92589842509"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-11-27",
+      "id": "INV-092",
+      "issue_date": "2026-10-28",
+      "lines": [
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "1584.69",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "1584.69",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0066",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "1901.63",
+      "total_net": "1584.69",
+      "total_vat": "316.94",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "316.94",
+          "taxable_amount": "1584.69"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999731643319548807469",
+        "name": "Laboratoire Durandeau EURL",
+        "postcode": "33000",
+        "siren": "124013590",
+        "street": "11 boulevard des Écoles",
+        "vat_id": "FR95124013590"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-12-01",
+      "id": "INV-093",
+      "issue_date": "2026-11-01",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "313.89",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "104.63",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "1658.16",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "1658.16",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "5763.45",
+          "number": 3,
+          "quantity": "5",
+          "unit_code": "DAY",
+          "unit_price": "1152.69",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0067",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "9282.60",
+      "total_net": "7735.50",
+      "total_vat": "1547.10",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1547.10",
+          "taxable_amount": "7735.50"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Montpellier",
+        "country": "FR",
+        "iban": "FR7699999953307418367526740",
+        "name": "Bureau Corvelle EURL",
+        "postcode": "34000",
+        "siren": "322903923",
+        "street": "72 rue du Moulin",
+        "vat_id": "FR38322903923"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-12-02",
+      "id": "INV-094",
+      "issue_date": "2026-11-02",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "781.66",
+          "number": 1,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "781.66",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "30.06",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "30.06",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Journée de conseil",
+          "net_amount": "955.21",
+          "number": 3,
+          "quantity": "1",
+          "unit_code": "DAY",
+          "unit_price": "955.21",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0068",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "2117.31",
+      "total_net": "1766.93",
+      "total_vat": "350.38",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "347.37",
+          "taxable_amount": "1736.87"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "3.01",
+          "taxable_amount": "30.06"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Strasbourg",
+        "country": "FR",
+        "iban": "FR7699999543804187377268643",
+        "name": "Groupe Roquelin SARL",
+        "postcode": "67000",
+        "siren": "407120591",
+        "street": "27 impasse des Écoles",
+        "vat_id": "FR59407120591"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-12-05",
+      "id": "INV-095",
+      "issue_date": "2026-11-05",
+      "lines": [
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "459.99",
+          "number": 1,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "153.33",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Déjeuner de travail",
+          "net_amount": "17.08",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "17.08",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "1231.30",
+          "number": 3,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "615.65",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "3383.72",
+          "number": 4,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "3383.72",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0069",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "6108.80",
+      "total_net": "5092.09",
+      "total_vat": "1016.71",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1015.00",
+          "taxable_amount": "5075.01"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "1.71",
+          "taxable_amount": "17.08"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Bordeaux",
+        "country": "FR",
+        "iban": "FR7699999466292500520518527",
+        "name": "Agence Ostrevan EURL",
+        "postcode": "33000",
+        "siren": "291579209",
+        "street": "57 place Victor Hugo",
+        "vat_id": "FR78291579209"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-12-06",
+      "id": "INV-096",
+      "issue_date": "2026-11-06",
+      "lines": [
+        {
+          "description": "Maintenance mensuelle",
+          "net_amount": "519.72",
+          "number": 1,
+          "quantity": "2",
+          "unit_code": "MON",
+          "unit_price": "259.86",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "78.67",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "78.67",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3176.28",
+          "number": 3,
+          "quantity": "4",
+          "unit_code": "DAY",
+          "unit_price": "794.07",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Formation intra-entreprise",
+          "net_amount": "10818.01",
+          "number": 4,
+          "quantity": "7",
+          "unit_code": "DAY",
+          "unit_price": "1545.43",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0070",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "17511.22",
+      "total_net": "14592.68",
+      "total_vat": "2918.54",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "2918.54",
+          "taxable_amount": "14592.68"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "currency": "EUR",
+      "direction": "out",
+      "due_date": "2026-12-09",
+      "id": "INV-097",
+      "issue_date": "2026-11-09",
+      "lines": [
+        {
+          "description": "Fournitures de bureau",
+          "net_amount": "508.80",
+          "number": 1,
+          "quantity": "12",
+          "unit_code": "C62",
+          "unit_price": "42.40",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Traiteur pour séminaire",
+          "net_amount": "147.84",
+          "number": 2,
+          "quantity": "6",
+          "unit_code": "C62",
+          "unit_price": "24.64",
+          "vat_rate": "10"
+        },
+        {
+          "description": "Location de matériel",
+          "net_amount": "433.11",
+          "number": 3,
+          "quantity": "3",
+          "unit_code": "MON",
+          "unit_price": "144.37",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Transport de marchandises",
+          "net_amount": "1877.60",
+          "number": 4,
+          "quantity": "4",
+          "unit_code": "C62",
+          "unit_price": "469.40",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FC000250",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Marseille",
+        "country": "FR",
+        "iban": "FR7699999856048782959703390",
+        "name": "Ateliers Gervalon SAS",
+        "postcode": "13002",
+        "siren": "516688090",
+        "street": "62 boulevard Jean Jaurès",
+        "vat_id": "FR14516688090"
+      },
+      "total_gross": "3546.03",
+      "total_net": "2967.35",
+      "total_vat": "578.68",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "563.90",
+          "taxable_amount": "2819.51"
+        },
+        {
+          "rate": "10",
+          "tax_amount": "14.78",
+          "taxable_amount": "147.84"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Tours",
+        "country": "FR",
+        "iban": "FR7699999183455602310991205",
+        "name": "Groupe Orbessan SAS",
+        "postcode": "37000",
+        "siren": "337352447",
+        "street": "118 allée Pasteur",
+        "vat_id": "FR93337352447"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-12-19",
+      "id": "INV-098",
+      "issue_date": "2026-11-19",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "2988.00",
+          "number": 1,
+          "quantity": "6",
+          "unit_code": "DAY",
+          "unit_price": "498.00",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Hébergement applicatif",
+          "net_amount": "317.15",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "MON",
+          "unit_price": "317.15",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0071",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "3966.18",
+      "total_net": "3305.15",
+      "total_vat": "661.03",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "661.03",
+          "taxable_amount": "3305.15"
+        }
+      ]
+    },
+    {
+      "buyer": {
+        "city": "Dijon",
+        "country": "FR",
+        "iban": "FR7699999238897893224024657",
+        "name": "Cabinet Hautrive SASU",
+        "postcode": "21000",
+        "siren": "498133719",
+        "street": "39 rue des Tanneurs",
+        "vat_id": "FR60498133719"
+      },
+      "currency": "EUR",
+      "direction": "in",
+      "due_date": "2026-12-23",
+      "id": "INV-099",
+      "issue_date": "2026-11-23",
+      "lines": [
+        {
+          "description": "Développement logiciel",
+          "net_amount": "3586.85",
+          "number": 1,
+          "quantity": "5",
+          "unit_code": "DAY",
+          "unit_price": "717.37",
+          "vat_rate": "20"
+        },
+        {
+          "description": "Audit de sécurité",
+          "net_amount": "4283.38",
+          "number": 2,
+          "quantity": "1",
+          "unit_code": "C62",
+          "unit_price": "4283.38",
+          "vat_rate": "20"
+        }
+      ],
+      "number": "FA-2026-0072",
+      "payment_terms": "Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.",
+      "seller": {
+        "city": "Rennes",
+        "country": "FR",
+        "iban": "FR7699999967645796514310029",
+        "name": "Laboratoire Tauriac SA",
+        "postcode": "35000",
+        "siren": "551280472",
+        "street": "101 allée du Port",
+        "vat_id": "FR61551280472"
+      },
+      "total_gross": "9444.28",
+      "total_net": "7870.23",
+      "total_vat": "1574.05",
+      "vat": [
+        {
+          "rate": "20",
+          "tax_amount": "1574.05",
+          "taxable_amount": "7870.23"
+        }
+      ]
+    }
+  ],
+  "seed": 4242,
+  "version": "1.0.0"
+}
