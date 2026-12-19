@@ -8,7 +8,6 @@ because synthetic labels are cleaner than real ones.
 from __future__ import annotations
 
 import random
-import unicodedata
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import date, timedelta
@@ -16,6 +15,7 @@ from decimal import Decimal
 from typing import Literal
 
 from reconciliation.dataset.identifiers import random_iban, random_siren, vat_id
+from reconciliation.matching import ascii_upper
 from reconciliation.models import (
     Allocation,
     BankLine,
@@ -625,12 +625,7 @@ def _label(draft: _Draft) -> str:
     else:
         kind = "VIR SEPA RECU /DE" if draft.amount > 0 else "VIR SEPA EMIS /A"
         text = f"{kind} {draft.counterparty or ''} /MOTIF {draft.remittance or ''}"
-    return " ".join(_ascii_upper(text).split())[:70]
-
-
-def _ascii_upper(text: str) -> str:
-    decomposed = unicodedata.normalize("NFKD", text)
-    return "".join(c for c in decomposed if not unicodedata.combining(c)).upper()
+    return " ".join(ascii_upper(text).split())[:70]
 
 
 def generate(seed: int = DEFAULT_SEED) -> Dataset:

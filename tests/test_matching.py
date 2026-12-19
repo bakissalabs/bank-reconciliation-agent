@@ -183,3 +183,13 @@ def test_invoice_number_without_letters_or_digits_is_never_cited() -> None:
     invoices = [invoice("A", "--", "10.00"), invoice("B", "FA-1", "100.00")]
     decision = one(invoices, line("L", "100.00", remittance="FA-1"))
     assert (decision.status, decision.candidates) == ("matched", ("B",))
+
+
+def test_group_search_skips_a_counterparty_with_too_many_open_invoices() -> None:
+    invoices = [invoice(f"I{n}", f"FA-{n}", f"{n}.00") for n in range(1, 8)]
+    target = line("L", "3.00", counterparty="ATELIER CORVELLE")  # I1 + I2 is the only pair
+    # 3.00 also matches I3 alone, so drop I3 to force the group search.
+    invoices = [i for i in invoices if i.id != "I3"]
+    assert one(invoices, target).rule == "counterparty_group"
+    capped = Matcher(invoices, Rules(max_group_pool=5)).run([target])
+    assert (capped[0].status, capped[0].rule) == ("ambiguous", "counterparty_open_invoices")

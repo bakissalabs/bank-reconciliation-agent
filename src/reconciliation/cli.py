@@ -11,7 +11,7 @@ from reconciliation.dataset import files
 from reconciliation.dataset.generator import DEFAULT_SEED, GENERATOR_VERSION, generate
 from reconciliation.evaluation import Score, report_json, report_markdown, score
 from reconciliation.matching import match
-from reconciliation.statements import read_camt, read_csv
+from reconciliation.statements import read_camt, read_csv, read_statement
 
 DATA_DIR = Path("data/synthetic")
 REPORT_DIR = Path("reports")
@@ -87,7 +87,7 @@ def _load(args: argparse.Namespace) -> int:
     with db.connect() as conn:
         db.migrate(conn)
         invoices = files.load_invoices(args.data / files.INVOICES)
-        lines = read_camt(args.data / files.STATEMENT_CAMT)
+        lines = read_statement(args.statement or args.data / files.STATEMENT_CAMT)
         db.replace_dataset(conn, invoices, lines)
     print(f"loaded {len(invoices)} invoices and {len(lines)} bank lines")
     return 0
@@ -115,6 +115,9 @@ def main(argv: list[str] | None = None) -> int:
 
     sub = commands.add_parser("load", help="load the dataset into Postgres")
     sub.add_argument("--data", type=Path, default=DATA_DIR)
+    sub.add_argument(
+        "--statement", type=Path, help="camt.053 (.xml) or CSV statement; default: the dataset's"
+    )
     sub.set_defaults(func=_load)
 
     args = parser.parse_args(argv)

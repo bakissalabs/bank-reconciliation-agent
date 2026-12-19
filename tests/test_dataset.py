@@ -3,6 +3,8 @@ from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
+import pytest
+
 from reconciliation import cli
 from reconciliation.dataset import files
 from reconciliation.dataset.generator import (
@@ -14,7 +16,7 @@ from reconciliation.dataset.generator import (
 )
 from reconciliation.dataset.identifiers import iban_valid, luhn_valid, vat_id
 from reconciliation.models import money
-from reconciliation.statements import read_camt, read_csv
+from reconciliation.statements import read_camt, read_csv, read_statement
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "synthetic"
 
@@ -144,4 +146,23 @@ def test_camt_batch_entry_without_value_date_or_label(tmp_path: Path) -> None:
     assert [(b.id, b.amount, b.value_date, b.label) for b in lines] == [
         ("B1", Decimal("10.00"), date(2026, 10, 1), ""),
         ("B1-2", Decimal("20.00"), date(2026, 10, 1), ""),
+    ]
+
+
+@pytest.mark.parametrize("indicator", ["XXXX", ""])
+def test_camt_rejects_an_unknown_credit_debit_indicator(tmp_path: Path, indicator: str) -> None:
+    path = tmp_path / "bad.xml"
+    bad = CAMT_BATCH.replace(b"<CdtDbtInd>CRDT</CdtDbtInd><Sts>", b"<Sts>")
+    bad = bad.replace(
+        b"<CdtDbtInd>CRDT</CdtDbtInd>", f"<CdtDbtInd>{indicator}</CdtDbtInd>".encode()
+    )
+    path.write_bytes(bad)
+    with pytest.raises(ValueError, match="credit/debit indicator"):
+        read_camt(path)
+
+
+def test_read_statement_picks_the_reader_from_the_suffix(dataset: Dataset) -> None:
+    assert read_statement(DATA / files.STATEMENT_CAMT) == dataset.lines
+    assert [b.id for b in read_statement(DATA / files.STATEMENT_CSV)] == [
+        b.id for b in dataset.lines
     ]
