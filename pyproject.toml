@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bank-reconciliation-agent"
+version = "0.1.0.dev0"
+description = "Bank reconciliation for French invoices: deterministic rules first, an LLM only on ambiguous lines, a human has the last word."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "Rivel BABINDAMANA KOUKEBA" }]
+dependencies = [
+  "fastapi==0.168.3",
+  "psycopg[binary]==3.3.10",
+  "pycamt==1.1.1",
+  "uvicorn==0.58.0",
+]
+
+[project.scripts]
+reconcile = "reconciliation.cli:main"
+
+[dependency-groups]
+dev = [
+  "httpx2==2.18.1",
+  "pyright==1.1.414",
+  "pytest==9.2.0",
+  "ruff==0.17.8",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reconciliation"]
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config", "-ra"]
+xfail_strict = true
+filterwarnings = ["error"]
+
+[tool.pyright]
+include = ["src", "tests"]
+pythonVersion = "3.13"
+typeCheckingMode = "strict"
+reportMissingTypeStubs = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+  "E", "W", "F", "I", "N", "UP", "B", "A", "C4", "SIM", "PT", "RET", "RUF", "PL", "PERF",
+  "S", "BLE", "FBT", "PIE", "PTH", "TRY", "ERA", "DTZ",
+]
+ignore = [
+  "PLR2004", # small literal constants read better inline
+  "TRY003",  # messages are built at the raise site on purpose
+  "S311",    # the generator wants a seeded PRNG, not a secure one
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "PLR0913", "PLR0917", "FBT", "S105"]

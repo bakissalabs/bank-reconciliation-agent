@@ -1,0 +1,226 @@
+{
+  "dataset_version": "1.0.0",
+  "results": {
+    "CSV": {
+      "by_category": {
+        "bank_fee": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 3,
+          "wrong": 0
+        },
+        "duplicate": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 4,
+          "wrong": 0
+        },
+        "exact_reference": {
+          "correct": 36,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "grouped_name": {
+          "correct": 3,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "grouped_reference": {
+          "correct": 1,
+          "missed": 0,
+          "rejected": 0,
+          "review": 3,
+          "wrong": 0
+        },
+        "name_only": {
+          "correct": 8,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "no_invoice": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 105,
+          "review": 0,
+          "wrong": 0
+        },
+        "partial": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 14,
+          "wrong": 0
+        },
+        "poor_label": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 6,
+          "wrong": 0
+        },
+        "recurring": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 3,
+          "wrong": 0
+        },
+        "reference_variant": {
+          "correct": 8,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "rounding": {
+          "correct": 5,
+          "missed": 0,
+          "rejected": 0,
+          "review": 1,
+          "wrong": 0
+        }
+      },
+      "by_rule": {
+        "amount_only": 6,
+        "counterparty_amount": 8,
+        "counterparty_group": 3,
+        "counterparty_open_invoices": 3,
+        "no_candidate": 105,
+        "reference": 50,
+        "reference_mismatch": 25
+      },
+      "correct": 61,
+      "errors": [],
+      "lettering_rate": 0.6703,
+      "lines": 200,
+      "lines_with_invoice": 91,
+      "matched": 61,
+      "missed": 0,
+      "precision": 1.0,
+      "rejected": 105,
+      "review": 34,
+      "review_share": 0.17,
+      "review_with_truth_in_candidates": 27,
+      "wrong": 0
+    },
+    "camt.053": {
+      "by_category": {
+        "bank_fee": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 3,
+          "wrong": 0
+        },
+        "duplicate": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 4,
+          "wrong": 0
+        },
+        "exact_reference": {
+          "correct": 36,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "grouped_name": {
+          "correct": 3,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "grouped_reference": {
+          "correct": 4,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "name_only": {
+          "correct": 8,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "no_invoice": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 105,
+          "review": 0,
+          "wrong": 0
+        },
+        "partial": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 14,
+          "wrong": 0
+        },
+        "poor_label": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 6,
+          "wrong": 0
+        },
+        "recurring": {
+          "correct": 0,
+          "missed": 0,
+          "rejected": 0,
+          "review": 3,
+          "wrong": 0
+        },
+        "reference_variant": {
+          "correct": 8,
+          "missed": 0,
+          "rejected": 0,
+          "review": 0,
+          "wrong": 0
+        },
+        "rounding": {
+          "correct": 5,
+          "missed": 0,
+          "rejected": 0,
+          "review": 1,
+          "wrong": 0
+        }
+      },
+      "by_rule": {
+        "amount_only": 6,
+        "counterparty_amount": 8,
+        "counterparty_group": 3,
+        "counterparty_open_invoices": 3,
+        "no_candidate": 105,
+        "reference": 53,
+        "reference_mismatch": 22
+      },
+      "correct": 64,
+      "errors": [],
+      "lettering_rate": 0.7033,
+      "lines": 200,
+      "lines_with_invoice": 91,
+      "matched": 64,
+      "missed": 0,
+      "precision": 1.0,
+      "rejected": 105,
+      "review": 31,
+      "review_share": 0.155,
+      "review_with_truth_in_candidates": 27,
+      "wrong": 0
+    }
+  },
+  "seed": 4242
+}
