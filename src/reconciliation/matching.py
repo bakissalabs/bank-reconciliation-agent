@@ -30,6 +30,9 @@ class Rules:
     """Largest gap, in euros, still read as a rounding difference."""
     max_group: int = 4
     """Most invoices one payment may settle without a reference."""
+    max_group_pool: int = 12
+    """Most open invoices of one counterparty searched for a group: 12, with groups of up to
+    4, is 781 sums. Past that, the line goes to review rather than to an unbounded search."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -196,7 +199,7 @@ class Matcher:
                 self._close(same, evidence.amount),
                 (same[0].id,),
             )
-        if same:
+        if same or len(pool) > self.rules.max_group_pool:
             return None
         groups = [
             group

@@ -52,7 +52,10 @@ def read_camt(path: Path) -> tuple[BankLine, ...]:
     for tx in transactions:
         if tx.get("Status") not in {None, "BOOK"}:
             continue
-        credit = tx["CreditDebitIndicator"] == "CRDT"
+        indicator = tx.get("CreditDebitIndicator")
+        if indicator not in {"CRDT", "DBIT"}:
+            raise ValueError(f"camt.053 entry with credit/debit indicator {indicator!r}")
+        credit = indicator == "CRDT"
         amount = money(_required(tx, "Amount"))
         # pycamt keeps absent optional entry fields as None; ValDt is optional.
         booked = date.fromisoformat(_required(tx, "BookingDate")[:10])
