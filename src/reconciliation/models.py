@@ -12,6 +12,10 @@ type Direction = Literal["in", "out"]
 
 CENT = Decimal("0.01")
 
+SETTLEMENT_GAP = Decimal("1.00")
+"""Most a payment may exceed what it settles: a customer rounding up leaves a gap that is
+booked apart, never on the invoice."""
+
 
 def money(value: Decimal | int | str) -> Decimal:
     """Round to the cent, half up, as French invoices do."""

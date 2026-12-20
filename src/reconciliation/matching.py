@@ -282,3 +282,39 @@ def match(
 ) -> tuple[Decision, ...]:
     """Run the rules once over a statement."""
     return Matcher(invoices, rules).run(lines)
+
+
+class GreedyMatcher(Matcher):
+    """A baseline that settles every line it has a candidate for, as naive tools do.
+
+    It is never used to write anything: it measures what the cautious rules avoid. A cited
+    invoice is settled whatever the amount or its balance, and otherwise the oldest candidate
+    wins. Lines still run oldest first, so monthly payments of one amount fall in order.
+    """
+
+    def _leftover(self, evidence: _Evidence) -> Decision:
+        decision = super()._leftover(evidence)
+        if decision.status != "ambiguous":
+            return decision
+        if evidence.references:
+            chosen = [self.invoices[i] for i in evidence.references]
+        else:
+            pool = [self.invoices[i] for i in decision.candidates if self.open[i] > 0]
+            same = [i for i in pool if self._near(self.open[i.id], evidence.amount)]
+            chosen = (same or pool)[:1]
+        if not chosen:
+            return decision
+        ids = tuple(i.id for i in chosen)
+        return Decision(
+            evidence.line.id,
+            "matched",
+            f"greedy_{decision.rule}",
+            f"settles {self._numbers(ids)} without checking the amount or the balance",
+            self._close(chosen, evidence.amount),
+            ids,
+        )
+
+
+def greedy_match(invoices: Iterable[Invoice], lines: Iterable[BankLine]) -> tuple[Decision, ...]:
+    """Run the greedy baseline once over a statement."""
+    return GreedyMatcher(invoices).run(lines)

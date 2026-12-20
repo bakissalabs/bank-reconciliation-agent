@@ -3,3 +3,5 @@
 .claude
 reports
 **/__pycache__
+web/node_modules
+web/dist
