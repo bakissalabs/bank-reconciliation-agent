@@ -109,7 +109,8 @@ From [`reports/llm.md`](reports/llm.md), dataset 1.0.0:
 | Lettering, rules alone | 70.3 % | 67.0 % | 70.3 % |
 | Lettering, rules then approved proposals | 100.0 % | 100.0 % | 100.0 % |
 | Errors avoided against greedy rules | 4 | 7 | 4 |
-| Cost of the run, per ambiguous line | $0, $0 | $0, $0 | $0.136, $0.0044 |
+| Cost of the run | $0 | $0 | $0.136 |
+| Cost per ambiguous line | $0 | $0 | $0.0044 |
 | Median wait per answer | 2.7 s | 2.6 s | 122 s (one batch) |
 
 Measured on 2026-12-20, dataset 1.0.0, at commit `520e8a7`. Models:
@@ -125,8 +126,7 @@ Replay both with no model, key or network, and compare with the committed report
 make bench-check
 ```
 
-`make bench` rewrites `reports/llm.md` from the recorded answers. Mistral is not compared: the
-only two providers are Claude and the local one.
+`make bench` rewrites `reports/llm.md` from the recorded answers.
 
 "Errors avoided" counts the wrong entries that less careful rules would have written: rules that
 settle every line with a candidate (a cited invoice whatever its balance, else the oldest one).
