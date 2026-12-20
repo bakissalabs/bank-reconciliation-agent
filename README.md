@@ -8,6 +8,9 @@ emptied when a new dataset is loaded.
 
 Technical demo. Not accounting software, no warranty of any kind.
 
+The numbers below show that the pipeline works end to end. They do not show how a model fares on
+real bank statements: see [What these numbers are worth](#what-these-numbers-are-worth).
+
 ## Quick start
 
 Needs Python 3.13, [uv](https://docs.astral.sh/uv/) and Docker.
@@ -106,12 +109,24 @@ From [`reports/llm.md`](reports/llm.md), dataset 1.0.0:
 | Lettering, rules alone | 70.3 % | 67.0 % | 70.3 % |
 | Lettering, rules then approved proposals | 100.0 % | 100.0 % | 100.0 % |
 | Errors avoided against greedy rules | 4 | 7 | 4 |
-| Cost of the run, per ambiguous line | $0, $0 | $0, $0 | $0.136, $0.0044 |
+| Cost of the run | $0 | $0 | $0.136 |
+| Cost per ambiguous line | $0 | $0 | $0.0044 |
 | Median wait per answer | 2.7 s | 2.6 s | 122 s (one batch) |
 
-Measured on 2026-12-20. The local model is Qwen4-35B-A3B served by llama.cpp's `llama-server`,
-without reasoning, on an Apple silicon Mac; Claude runs at effort `medium`, batch price.
-`make bench` replays both and rewrites the report.
+Measured on 2026-12-20, dataset 1.0.0, at commit `520e8a7`. Models:
+
+| | Version | Setup |
+|---|---|---|
+| Claude | `claude-opus-5-5` (Claude Opus 5.5) | Message Batches API at half price, effort `medium`, prompt cache |
+| Local | `qwen4`: Qwen4-35B-A3B, Unsloth GGUF `UD-IQ4_XS` | llama.cpp 1.2.0 (build 13368) `llama-server`, no reasoning, Apple silicon Mac |
+
+Replay both with no model, key or network, and compare with the committed report:
+
+```sh
+make bench-check
+```
+
+`make bench` rewrites `reports/llm.md` from the recorded answers.
 
 "Errors avoided" counts the wrong entries that less careful rules would have written: rules that
 settle every line with a candidate (a cited invoice whatever its balance, else the oldest one).
@@ -121,12 +136,25 @@ amount is split. The dataset is small and the prompt was tuned on it, so these n
 pipeline works, not how a model fares on real statements. Explanations read well but are not
 always right in their arithmetic: they help a reviewer, they do not replace the check.
 
+## What these numbers are worth
+
+- The dataset is easy. It is synthetic, small (200 lines, 31 to 34 of them ambiguous) and cleaner
+  than a real statement. Both models get every ambiguous line right, so it cannot tell them apart.
+- The model instructions were tuned on this same dataset, so the results are not held out.
+- Each model ran once. There is no spread, and a latency of 122 s is a batch queue, not a speed.
+- Real statements bring formats, labels and customer habits this generator does not produce.
+
+To judge a model for your own data, put your statements and invoices through `reconcile` and read
+the report; do not rely on these figures.
+
 ## Review UI
 
 `web/` is a small TypeScript page, no framework: the queue, one card per line with the proposal,
 its score and explanation, the candidates with their open balance, and approve, book on another
 invoice, or reject; then the journal. `npm --prefix web run dev` serves it with hot reload
 against the API on port 8000. It follows the system light or dark theme and works down to 360 px.
+
+![Review queue, light theme](docs/review-queue.png)
 
 ## Tracing
 

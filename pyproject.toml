@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bank-reconciliation-agent"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "Bank reconciliation for French invoices: deterministic rules first, an LLM only on ambiguous lines, a human has the last word."
 readme = "README.md"
 license = "MIT"
