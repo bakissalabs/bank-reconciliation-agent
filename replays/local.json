@@ -1,0 +1,635 @@
+{
+ "answers": {
+  "013f1eb0566b7f3d78737ba6e4ff31ec173a68ece3789eec0b1dcf04a3ae78ee": {
+   "seconds": 2.83,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-009\",\n      \"amount\": 1204.87\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance explicitly references FA-2026-0007 (INV-009) as an 'acompte' (partial payment). An earlier line (20260901-0002) already paid 4532.63 toward the same invoice as '1/2'; together with this 1204.87 acompte the total is 5737.50, exactly the invoice total. The counterparty matches and the amount is well within the open balance.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1059,
+    "output_tokens": 188
+   }
+  },
+  "022cf30aac5a881abcbad37dfb0175b6aa2cde3766f6a908ec0f6626fe909f90": {
+   "seconds": 1.83,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.97,\n  \"explanation\": \"Invoice INV-016 (FA-2026-0013) is already fully settled by a payment of the same amount (5513.09) on 2026-09-30. This line is a duplicate payment referencing the same invoice for the same amount, so it pays no open invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 937,
+    "output_tokens": 113
+   }
+  },
+  "09a39e85c2358f3de184e5ec263444261c9342666663dd0062977aaa17d4fe85": {
+   "seconds": 2.71,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-009\",\n      \"amount\": 1204.87\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The label explicitly references FA-2026-0007 (INV-009) with 'ACOMPTE' (instalment), and the earlier line of 4,532.63 ('1/2') plus this 1,204.87 ('ACOMPTE') sum to exactly 5,737.50, the invoice total. This is a partial payment (instalment) on the open invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1013,
+    "output_tokens": 171
+   }
+  },
+  "18572136e0f1bd64e08cea067f41182ef221ebd36b9815e3c85f6025b3b15e2d": {
+   "seconds": 2.45,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-033\",\n      \"amount\": 592.02\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label explicitly references FA-2026-0025 (INV-033) with 'SOLDE' (final payment). An earlier line of 347.70 was a partial payment ('1/2'), and 347.70 + 592.02 = 939.72, exactly the invoice total, so this is the complementary final instalment.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1003,
+    "output_tokens": 163
+   }
+  },
+  "1a2c88a4023c1ec49c1a44cc7f7e0a9cb58820fe3006174879737120be766f36": {
+   "seconds": 2.48,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-015\",\n      \"amount\": 4085.37\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance explicitly references FA-2026-0012 (INV-015) with \\\"1/3\\\", indicating a one-third instalment payment. The amount 4085.37 is a partial payment well within the open balance of 6097.56, consistent with the French instalment payment practice described in the rules.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1216,
+    "output_tokens": 152
+   }
+  },
+  "1ca87f31e28adefaa946d18613aac37462c98f6b7fe546729bb59ca30b52ed56": {
+   "seconds": 2.51,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-025\",\n      \"amount\": 439.86\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance explicitly references invoice 2026/0680 (INV-025) as an 'acompte' (instalment). The 439.86 is a partial payment well within the 1466.18 open balance, consistent with the instalment pattern seen in the earlier and later unsettled lines for the same invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1183,
+    "output_tokens": 151
+   }
+  },
+  "1d86e1b81b04f8e7bd4e7ca5e61b73ba033f5b135eb3159581e06ff9fc1d92f2": {
+   "seconds": 2.5,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-033\",\n      \"amount\": 347.70\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label explicitly references FA-2026-0025 (INV-033) with '1/2', indicating a half-payment instalment. The later line (592.02) is labelled 'SOLDE' (balance) for the same invoice, and 347.70 + 592.02 = 939.72, which exactly matches the invoice total. This is a standard two-instalment payment plan.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1002,
+    "output_tokens": 176
+   }
+  },
+  "210573507a3679726f3193838251dda50249794ee020b6c6369b5ab47121769c": {
+   "seconds": 1.74,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"Invoice INV-00574 (INV-044) is already fully settled by a payment of 1409.25 on 2026-10-30 with open balance 0.00. This line is a duplicate payment of the same amount referencing the same invoice, so it pays none of the candidates.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 914,
+    "output_tokens": 114
+   }
+  },
+  "22637f55692f24a32699c40b621f876976b5064387a81e646bc58425747ae8d6": {
+   "seconds": 2.44,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-068\",\"amount\":5702.71}],\"confidence\":0.97,\"explanation\":\"The line amount of 5702.71 exactly matches the open balance of INV-068 (Cabinet Hautrive SASU). The other candidate (INV-009, 5737.50) does not match the amount and already has two earlier partial payments from Maison Montclarin. No counterparty or reference on the line, but the exact amount match is decisive.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1287,
+    "output_tokens": 126
+   }
+  },
+  "2cc24fc930faf8bdbc00436dd761c1a4f9d1efb2b8bb3da2c5d72399e3fde814": {
+   "seconds": 2.62,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-011\",\n      \"amount\": 1145.14\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label explicitly references invoice 202600058 (INV-011) with '1/2', indicating a half-payment instalment. The amount 1145.14 is less than the open balance of 2602.59, and the later line of 1457.45 (the remaining half) would complete the invoice (1145.14 + 1457.45 = 2602.59).\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 998,
+    "output_tokens": 183
+   }
+  },
+  "3959494583afe7748889e3548a354ba89f4d75766f7db39f462c2f3b3fddc454": {
+   "seconds": 3.61,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-034\",\"amount\":1901.63}],\"confidence\":0.82,\"explanation\":\"Fabrique Ferrandiere SARL pays 1901.63 on 2026-10-20, which exactly matches the open balance of INV-034 (FA-2026-0026, issued 2026-08-28, the oldest open invoice). The later lines on 2026-11-05 and 2026-11-25 (also 1901.63) would settle INV-067 and INV-074 in order, and the 8443.15 line on 2026-10-30 matches INV-074's total. No remittance reference is given, but the amount and chronological order strongly point to the oldest invoice.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1484,
+    "output_tokens": 219
+   }
+  },
+  "3b1fc52a339b50037ca6b81694b2b45193f5e88c927086f39854f1f10ed72a44": {
+   "seconds": 3.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":121.95}],\"confidence\":0.92,\"explanation\":\"The label explicitly references FA-2026-0012 (INV-015) with 'ACOMPTE' (instalment), and the counterparty name matches. The earlier line (20260922-0046) already paid 4085.37 toward the same invoice as a 1/3 instalment, leaving 2012.19 open; this 121.95 is a further partial payment well within the open balance. The rule stopped on reference_mismatch likely due to the amount not matching the invoice total, but partial instalment payments are normal.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1148,
+    "output_tokens": 176
+   }
+  },
+  "3dd2c33656d04f0b0f1cf03a714d2bd0dfbd7557cf08d309c55d1523a689a113": {
+   "seconds": 2.53,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-037\",\n      \"amount\": 12745.19\n    }\n  ],\n  \"confidence\": 0.92,\n  \"explanation\": \"The incoming SEPA transfer of 12,745.19 € exactly matches the open balance of INV-037 (FA-2026-0029) to the cent, and it is the only candidate invoice. The booking date (2026-10-01) is two days after the due date (2026-09-29), consistent with a normal payment. No counterparty or remittance reference is available, but the exact amount match is decisive.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 832,
+    "output_tokens": 185
+   }
+  },
+  "42abfd6782e521f300d3c5ea06dca210b7546ee9ce41c347177395afb778c5c9": {
+   "seconds": 2.41,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-064\",\n      \"amount\": 6731.10\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The remittance explicitly cites FA-2026-0047 (INV-064), the counterparty matches Studio Kervagan SAS, and the payment of 6731.10 is 6.32 € below the open balance of 6737.42 — a small bank-fee withholding typical of SEPA transfers. The invoice will remain slightly open for the withheld amount.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 880,
+    "output_tokens": 162
+   }
+  },
+  "43cba182047729846892bb38360792997c5d90d38669c9b75cdc052e526cb7a4": {
+   "seconds": 3.11,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-025\",\n      \"amount\": 425.19\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The remittance explicitly references invoice 2026/0680 (INV-025) as an 'acompte' (instalment). The counterparty matches, and the amount (425.19) is well within the open balance of 1466.18. Two earlier instalments (601.13 + 439.86 = 1040.99) have already been paid against the same invoice, leaving 425.19 open — exactly the amount of this line, confirming it is the final instalment.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1184,
+    "output_tokens": 200
+   }
+  },
+  "48689829289ff785304f877a7a10a8b645e89f18a9cb131490c0612c5d43b902": {
+   "seconds": 3.57,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    { \"invoice_id\": \"INV-021\", \"amount\": 2891.03 },\n    { \"invoice_id\": \"INV-030\", \"amount\": 9640.49 },\n    { \"invoice_id\": \"INV-042\", \"amount\": 7305.13 }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label references invoices 2026/0424, 2026/0425, and a third truncated as '2026/0' which corresponds to 2026/0426 (INV-042). The three open balances sum to exactly 19,836.65 (2891.03 + 9640.49 + 7305.13), matching the payment amount to the cent. The rule stopped only because it could not parse the truncated third reference.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1149,
+    "output_tokens": 244
+   }
+  },
+  "4a77963419b07668a6f89a1b7a60dc1596eb8d1fd5fe339ac4b42dd146a533de": {
+   "seconds": 1.79,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"Invoice F2026-869 (INV-003) is already fully settled by a payment of 979.50 on 2026-09-11 with the same reference. This line is an identical duplicate payment of the same amount and reference, so it pays no open invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 932,
+    "output_tokens": 109
+   }
+  },
+  "4b83435ba268f16867231a70cdde5cef19660fa32fefff5eb1dadbc809438257": {
+   "seconds": 2.66,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-013\",\"amount\":6124.77}],\"confidence\":0.92,\"explanation\":\"The remittance explicitly references FA-2026-0010 (INV-013) and the counterparty is Cabinet Aubrelin SAS, matching the invoice partner. The payment of 6124.77 is 10.62 below the open balance of 6135.39, consistent with bank fees withheld by the customer's bank. No prior payments are matched to this invoice.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1501,
+    "output_tokens": 132
+   }
+  },
+  "4cdc9a22c7848a311bc33795508547caa4ef483b2a9abd24cb09928c5ae53da2": {
+   "seconds": 2.75,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-025\",\n      \"amount\": 425.19\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label explicitly references invoice 2026/0680 (INV-025) with 'ACOMPTE' (instalment), and the counterparty is Cabinet Termanon SA. This is the third instalment (after 601.13 and 439.86 already paid), totalling 1,466.18 which exactly equals the invoice total. The amount is well within the open balance.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1126,
+    "output_tokens": 168
+   }
+  },
+  "56bd465bf4725809f42c27908d3d03fb6aa42bf206ecd6e47f720c437a804301": {
+   "seconds": 2.05,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-020\",\"amount\":2309.87}],\"confidence\":0.92,\"explanation\":\"The payment label explicitly references FC000248 (INV-020), the amount 2 309.87 € is 7.87 € below the open balance of 2 317.74 €, consistent with bank fees withheld by the payer's bank. No other candidates exist, and the reference is unambiguous.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 851,
+    "output_tokens": 117
+   }
+  },
+  "5837e3656b71af96db31534f5c293b43ed5647e59d8bcc554c119499bc61ce79": {
+   "seconds": 2.51,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-005\",\n      \"amount\": 4053.96\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The label explicitly references FA-2026-0003 (INV-005) with 'ACOMPTE' (instalment), and the counterparty is Comptoir Gravonne. The earlier line (6080.95, '1/2') plus this line (4053.96) sum to 10134.91, exactly the invoice total, confirming these are two instalments settling the invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1014,
+    "output_tokens": 172
+   }
+  },
+  "5e345700e4de2868970afca54da1c8b8077037958551e89ad51baa00cb17f8ab": {
+   "seconds": 1.82,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"The line is an identical duplicate of the already-matched payment of 5,513.09 € for FA-2026-0013 (same amount, same reference, same counterparty). The invoice's open balance is 0.00, confirming it is fully settled. This is a duplicate payment, not a new settlement.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 936,
+    "output_tokens": 114
+   }
+  },
+  "61de97b916614f954535b728d57231efe1a9bce19053f5f643804f7d2545e82a": {
+   "seconds": 2.72,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":4085.37}],\"confidence\":0.95,\"explanation\":\"The line is from Comptoir Gravonne SARL, references FA-2026-0012 (INV-015), and the label says \\\"1/3\\\" — a one-third instalment. The amount 4085.37 is exactly one-third of the invoice total 6097.56. Two later lines (121.95 and 1890.24) are further instalments/accomptes on the same invoice, consistent with a staged payment plan.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1148,
+    "output_tokens": 154
+   }
+  },
+  "61ee47f40718547ab2d0b2054e95dd3a28237e3930aded0a85fccd3961d67776": {
+   "seconds": 2.47,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-025\",\"amount\":601.13}],\"confidence\":0.95,\"explanation\":\"The remittance explicitly references invoice 2026/0680 (INV-025) as an \\\"acompte\\\" (partial payment). The amount 601.13 is within the open balance of 1466.18, and the counterparty matches. The two later lines also reference the same invoice as acompte payments, consistent with instalment payments toward this invoice.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1182,
+    "output_tokens": 126
+   }
+  },
+  "684e646f137e61ea98e135cd489aa8ab7ef5c5ece0887b2a6c5500f38f9bb865": {
+   "seconds": 1.66,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"Invoice INV-00245 (INV-039) is already fully settled by a payment of 270.08 on 2026-10-14 with the same remittance reference. This line is a duplicate payment of the same amount for the same invoice, not a new settlement.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 918,
+    "output_tokens": 108
+   }
+  },
+  "6897987f5e510a96ec6e0307d7aed7ee25de17989c23c602ec9608a89744b193": {
+   "seconds": 2.82,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    { \"invoice_id\": \"INV-051\", \"amount\": 23314.60 },\n    { \"invoice_id\": \"INV-062\", \"amount\": 91.41 }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label references both FA-2026-0045 (INV-062, 91.41) and FA-2026-00… (truncated, but INV-051 is FA-2026-0040, 23,314.60). The two open balances sum to exactly 23,406.01, matching the line amount to the cent, confirming this is a combined payment of both invoices.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 999,
+    "output_tokens": 202
+   }
+  },
+  "68a59a69f9f8dced593db4761d1ce718f4d18bbc582fef623a58d7df1e469d6d": {
+   "seconds": 3.83,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-092\",\n      \"amount\": 1901.63\n    }\n  ],\n  \"confidence\": 0.72,\n  \"explanation\": \"Fabrique Ferrandiere pays 1901.63 regularly (three earlier unsettled lines of the same amount). Following the oldest-first rule, the three earlier lines take INV-034, INV-067, and INV-074 (8443.15), leaving INV-092 (1901.63, due 2026-11-27) for this line. The booking date of 2026-11-25 is just before the due date of INV-092, consistent with a timely payment.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1620,
+    "output_tokens": 203
+   }
+  },
+  "6b69f1b6b3ca061828ae789b72f577f22796284c42e98bbb2c3172af63c9d35b": {
+   "seconds": 1.93,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-041\",\"amount\":841.01}],\"confidence\":0.95,\"explanation\":\"The incoming SEPA transfer of 841.01 € exactly matches the open balance of INV-041 (FA-2026-0032) for 841.01 €, which is the only open invoice. The amount match is precise to the cent, making this a near-certain settlement.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 824,
+    "output_tokens": 111
+   }
+  },
+  "6cc7a3e1d3ed64c63477afb13922fcab88214bb7b47987907f9f85f0f5ad524c": {
+   "seconds": 2.68,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-009\",\n      \"amount\": 4532.63\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The remittance explicitly references FA-2026-0007 (INV-009) with '1/2', indicating a partial payment (half) of the 5,737.50 invoice. The counterparty matches, and the amount is well within the open balance. The later line (1,204.87, also referencing FA-2026-0007) would cover the remaining balance.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1058,
+    "output_tokens": 170
+   }
+  },
+  "6fcf636a7d3a4b136839d5e330b16805951c5a51f1f16e2d55f39d9c00d48000": {
+   "seconds": 3.59,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-011\",\n      \"amount\": 1457.45\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance explicitly references invoice 202600058 (INV-011) and the counterparty matches. An earlier line (20260901-0001) paid 1,145.14 as a half-instalment (\\\"1/2\\\"), and this line pays the remaining 1,457.45; together they sum to exactly 2,602.59, the invoice's open balance. The rule stopped because the amount is a partial payment rather than the full balance, but the instalment pattern and reference make the match clear.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1620,
+    "output_tokens": 208
+   }
+  },
+  "7428605a556f9909287e66f5516ca3f0abc6d23baa967f4c5312894fab835d50": {
+   "seconds": 2.69,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-033\",\n      \"amount\": 347.70\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance explicitly references FA-2026-0025 (INV-033) with '1/2', indicating a half-payment instalment. The later line labeled 'Solde FA-2026-0025' for 592.02 confirms the split: 347.70 + 592.02 = 939.72, exactly the invoice total. This is a standard French instalment payment pattern.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1046,
+    "output_tokens": 178
+   }
+  },
+  "7fc220f30206b792118478217edaa7e63cd93a7d54a6787f73a86de972b519b0": {
+   "seconds": 4.06,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-015\",\n      \"amount\": 1890.24\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The label explicitly references FA-2026-0012 (INV-015) with 'ACOMPTE' (partial payment), and the counterparty is Comptoir Gravonne. Two earlier lines from the same customer already paid 4085.37 + 121.95 = 4207.32 toward this invoice, leaving 1890.24 open — exactly the amount of this line. The rule stopped on a reference mismatch only because the amount differs from the invoice total, but this is a third instalment completing the payment.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1931,
+    "output_tokens": 200
+   }
+  },
+  "8346590e1e261b64c770392733e8506600753945ccc000f62b87a4951129c1e2": {
+   "seconds": 2.31,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-068\",\n      \"amount\": 5702.71\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The line amount of 5702.71 exactly matches the open balance of INV-068 (FA-2026-0051) with no other candidate fitting. The other unsettled lines are from Maison Montclarin paying a different invoice (FA-2026-0007), so they do not interfere.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1241,
+    "output_tokens": 149
+   }
+  },
+  "8c80543141aea6016f55d0a7d4472f7d3952aba7d81ec96552869dc3633b9c58": {
+   "seconds": 2.76,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-033\",\n      \"amount\": 592.02\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance 'Solde FA-2026-0025' refers to invoice INV-033 (number FA-2026-0025, open balance 939.72). An earlier line of 347.70 was a half-payment ('1/2'); this line is the remaining balance ('solde'). 347.70 + 592.02 = 939.72, exactly settling the invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1047,
+    "output_tokens": 181
+   }
+  },
+  "8dda6189d986bcfea8f46b50d67557abdbf0ea9722e25b1f8d60f8d275bbcb6a": {
+   "seconds": 2.29,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-061\",\n      \"amount\": 888.67\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The line label explicitly references FA-2026-0044 (INV-061) and the counterparty name matches. The payment of 889.00 exceeds the open balance of 888.67 by 0.33, which is a typical euro-rounding overpayment; the invoice receives its full open balance and the 0.33 difference is booked as a gap.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 858,
+    "output_tokens": 162
+   }
+  },
+  "963f866653da706302352ab12df34671990b83912f56d05c1ba1ee6aa4a4ec60": {
+   "seconds": 4.05,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-092\",\n      \"amount\": 1901.63\n    }\n  ],\n  \"confidence\": 0.72,\n  \"explanation\": \"This customer pays 1901.63 regularly (three earlier unsettled lines of the same amount). Following the oldest-first rule, those three lines take INV-034, INV-067, and INV-074 (the 8443.15 line on 2026-10-30 matches that invoice's exact amount), leaving INV-092 (FA-2026-0066, issued 2026-10-28, due 2026-11-27) for this line. The booking date of 2026-11-25 is close to the due date of INV-092, supporting the match.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1654,
+    "output_tokens": 235
+   }
+  },
+  "9e858ea989d3fe5d4cd7c11ec21ce1c3d175e86867036529f9be93e52cc0beb1": {
+   "seconds": 2.15,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-020\",\n      \"amount\": 2309.87\n    }\n  ],\n  \"confidence\": 0.92,\n  \"explanation\": \"The remittance explicitly cites FC000248 (INV-020) and the counterparty matches. The payment is 7.87 € short of the 2 317.74 € open balance, consistent with bank fees withheld by the payer's bank; the invoice stays open for the residual.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 865,
+    "output_tokens": 142
+   }
+  },
+  "a03ebf7f2990515f6ec97dc7ff28c91ee625ce38da221c20b5da67d1558e44c6": {
+   "seconds": 2.36,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-064\",\n      \"amount\": 6731.10\n    }\n  ],\n  \"confidence\": 0.82,\n  \"explanation\": \"The label explicitly references FA-2026-0047 (INV-064) and the counterparty is Studio Kervagan. The payment of 6,731.10 € is 6.32 € short of the 6,737.42 € open balance, consistent with bank fees withheld by the customer's bank. The invoice will remain partially open for the shortfall.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 862,
+    "output_tokens": 162
+   }
+  },
+  "a775442d5166d8e81fc51962b24cc861bf78fb18fe319f90412559049310c446": {
+   "seconds": 2.13,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-061\",\n      \"amount\": 888.67\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance explicitly cites FA-2026-0044 (INV-061), the counterparty matches, and the 0.33 € overpayment is a rounding difference. The invoice's open balance of 888.67 is fully covered, with 0.33 € left as a gap.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 875,
+    "output_tokens": 144
+   }
+  },
+  "a7dce79c9ed7e233c51f7c201c0ec4286667ebf232a8b95053ebf843b8be3f16": {
+   "seconds": 2.65,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-009\",\n      \"amount\": 4532.63\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The label explicitly references FA-2026-0007 (INV-009) with '1/2', indicating a partial payment (half) of the 5,737.50 invoice. The amount 4,532.63 is well within the open balance, and the other unsettled line (1,204.87, labelled 'ACOMPTE') is a separate later deposit. The invoice will remain open for the remaining 1,204.87.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1012,
+    "output_tokens": 185
+   }
+  },
+  "b601c2cb303c9112efa96983c694dc35b6843bb21c171daa85022f10a1a37e12": {
+   "seconds": 3.67,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    { \"invoice_id\": \"INV-077\", \"amount\": 5234.17 },\n    { \"invoice_id\": \"INV-087\", \"amount\": 2269.39 },\n    { \"invoice_id\": \"INV-090\", \"amount\": 14279.41 }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label references FA-2026-0064 and FA-2026-0058 and a third invoice number truncated at 'FA', and the line amount 21,782.97 equals the exact sum of all three open invoices (5,234.17 + 2,269.39 + 14,279.41). The rule stopped only because it could not reconcile two references against the full amount; the arithmetic confirms a batch payment of all three.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1156,
+    "output_tokens": 236
+   }
+  },
+  "b8068af0db30637b42bbec738506a129ef211ea3be923e3dd6446151486b33e1": {
+   "seconds": 4.03,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-067\",\n      \"amount\": 1901.63\n    }\n  ],\n  \"confidence\": 0.72,\n  \"explanation\": \"Fabrique Ferrandiere pays the same 1901.63 amount regularly (three unsettled lines of 1901.63 from this customer). The earlier line 20261020-0114 (1901.63) takes the oldest open invoice INV-034 (issued 2026-08-28), so this line takes the next in issue order, INV-067 (issued 2026-09-28). The later line 20261125-0186 would then take INV-092. The 8443.15 line is a different amount and likely covers INV-074 separately.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1653,
+    "output_tokens": 238
+   }
+  },
+  "bb2a63894e3f387bb32cde42aa1e81ed9e595eb325fabd5205c0d6381611a19a": {
+   "seconds": 3.44,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-005\",\"amount\":6080.95}],\"confidence\":0.92,\"explanation\":\"The remittance explicitly references FA-2026-0003 (INV-005) with \\\"1/2\\\", indicating a half-payment instalment. The amount 6080.95 is roughly 60% of the 10134.91 open balance, consistent with a partial payment. A later line (20260930-0072) also references FA-2026-0003 as \\\"acompte\\\", confirming this invoice is being paid in instalments.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1952,
+    "output_tokens": 159
+   }
+  },
+  "c2ce2f6ff617c6140f46f567def4e60ff3ad6f772b908399dedc54e08080def2": {
+   "seconds": 1.69,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"Invoice F2026-869 (INV-003) is already fully settled by a payment of 979.50 on 2026-09-11 with the same remittance reference. This line is a duplicate payment of the same invoice for the same amount, not a new settlement.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 928,
+    "output_tokens": 110
+   }
+  },
+  "c3a35452f80ba99d77951f8688fc6d33b492d041beb640ef166245eaf04bb40a": {
+   "seconds": 2.69,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-074\",\"amount\":8443.15}],\"confidence\":0.95,\"explanation\":\"The line amount of 8,443.15 € exactly matches the open balance of INV-074 (FA-2026-0056) from Fabrique Ferrandiere SARL, and the booking date (2026-10-30) falls within the invoice's payment window (due 2026-11-06). The other unsettled lines from the same counterparty are recurring subscription payments of 1,901.63 € each, unrelated to this invoice.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1246,
+    "output_tokens": 157
+   }
+  },
+  "d133a9ce42436f482308dbacf7a2e8f838d4d9f36dacf852aef9ff6a31366748": {
+   "seconds": 2.56,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-025\",\n      \"amount\": 439.86\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The label explicitly references invoice 2026/0680 (INV-025) with 'ACOMPTE' (instalment), and the counterparty is Cabinet Termanon. This is one of three instalment payments (601.13 + 439.86 + 425.19 = 1466.18) that exactly sum to the invoice's open balance, confirming a planned split payment.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1125,
+    "output_tokens": 171
+   }
+  },
+  "d207ffea1f3f846a1db2396176450ae7f54c4e83f0153609bb356f4ecb554868": {
+   "seconds": 1.79,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"Invoice INV-00574 is already fully settled (open balance 0.00) by the payment of 1409.25 on 2026-10-30. This line is an identical amount with the same reference, making it a duplicate payment, not a new settlement.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 919,
+    "output_tokens": 107
+   }
+  },
+  "d4e7534495186dceab504d97720f3a5e8bc4213db925d6eef33cc49c7246be0b": {
+   "seconds": 2.92,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-005\",\n      \"amount\": 4053.96\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The remittance explicitly references FA-2026-0003 (INV-005) with 'acompte' (partial payment), and the counterparty matches. The earlier unsettled line (6080.95, '1/2') plus this line (4053.96) sum to exactly 10134.91, the invoice's open balance, confirming both are instalments of the same invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1369,
+    "output_tokens": 171
+   }
+  },
+  "d9503110f685516b67d85782b979e119a7db870eae2408cc1ca73aa38a38c5b4": {
+   "seconds": 3.35,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-011\",\n      \"amount\": 1457.45\n    }\n  ],\n  \"confidence\": 0.93,\n  \"explanation\": \"The label explicitly references invoice 202600058 (INV-011) and the counterparty is Ateliers Mirandol SAS. An earlier line (20260901-0001) paid 1145.14 as a partial payment (\\\"1/2\\\") on the same invoice; this line pays the remaining balance of 1457.45 (1145.14 + 1457.45 = 2602.59 = open balance), fully settling the invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1524,
+    "output_tokens": 199
+   }
+  },
+  "ded74b1c73370d4b683e8f2936c79337dc7a9eddd6b7ed8f19128a38d960f2ff": {
+   "seconds": 3.3,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-005\",\"amount\":6080.95}],\"confidence\":0.92,\"explanation\":\"The label explicitly references FA-2026-0003 (INV-005) with \\\"1/2\\\", indicating a half-payment instalment. The amount 6080.95 is roughly half of the 10134.91 open balance and fits within it. A later line (20260930-0072) also references FA-2026-0003 as \\\"ACOMPTE\\\", consistent with a multi-part payment plan for this invoice.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1824,
+    "output_tokens": 155
+   }
+  },
+  "e04ac7a8462da9543d84530bbaaed6a8a4618d6ef8c092024a60bffff7aec1fb": {
+   "seconds": 4.14,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":1890.24}],\"confidence\":0.92,\"explanation\":\"The remittance explicitly references FA-2026-0012 (INV-015) as an \\\"acompte\\\" (partial payment), and the counterparty is Comptoir Gravonne. Earlier lines already paid 4085.37 + 121.95 = 4207.32 toward this invoice, leaving 1890.24 open, which exactly equals this line's amount. The 7.32 gap versus the 6097.56 total is explained by those earlier instalments.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2350,
+    "output_tokens": 163
+   }
+  },
+  "e0eff192016b2fe1b4b37b0c7fb8ce487737858005ee29e013945839a441f742": {
+   "seconds": 2.95,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":121.95}],\"confidence\":0.92,\"explanation\":\"The remittance explicitly references FA-2026-0012 (INV-015) as an 'acompte' (partial payment). The 121.95 is well within the 6097.56 open balance. An earlier line (20260922-0046, 4085.37) already paid 1/3 of the same invoice, and this is a further instalment, consistent with the French instalment payment pattern.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1533,
+    "output_tokens": 151
+   }
+  },
+  "e203b6e4cb68d1943263d91788f26cce7d27717cd6268621838c835771b142ee": {
+   "seconds": 2.77,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-025\",\n      \"amount\": 601.13\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The label explicitly references invoice 2026/0680 (INV-025) with 'ACOMPTE' (instalment), and the counterparty is Cabinet Termanon SA. The 601.13 is a partial payment well within the 1466.18 open balance, consistent with the two later instalments (439.86 + 425.19) that together with this line sum to 1466.18, exactly settling the invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1124,
+    "output_tokens": 185
+   }
+  },
+  "e694c8729fd565a7483f9ec849af0429e359c9d2fb2787f8c866ada1e42948d3": {
+   "seconds": 3.7,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-067\",\n      \"amount\": 1901.63\n    }\n  ],\n  \"confidence\": 0.82,\n  \"explanation\": \"Fabrique Ferrandiere pays the same 1901.63 monthly. The earlier 1901.63 line (2026-10-20) takes the oldest open invoice INV-034, and the 8443.15 line (2026-10-30) matches INV-074. This line (2026-11-05) therefore settles the next invoice in issue order, INV-067. The later 1901.63 line (2026-11-25) would take INV-092.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1619,
+    "output_tokens": 215
+   }
+  },
+  "e7ec108df8c90062e834fb32ae32459480ae96a07e28ca56305b47c22d38b650": {
+   "seconds": 1.63,
+   "text": "{\n  \"verdict\": \"no_invoice\",\n  \"allocations\": [],\n  \"confidence\": 0.95,\n  \"explanation\": \"The line references INV-00245 for the exact same amount (270.08) already settled by line 20261014-0101 on 2026-10-14. This is a duplicate payment of an already-settled invoice, not a new settlement.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 921,
+    "output_tokens": 111
+   }
+  },
+  "ea0010085f403df806b6871b2324cb62e7b354d70d955d8184897a0d0d4c153a": {
+   "seconds": 3.88,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-011\",\n      \"amount\": 1145.14\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The remittance '202600058 1/2' clearly indicates a half-payment (acompte) of invoice 202600058 (INV-011, open 2602.59). The amount 1145.14 is a partial payment well within the open balance, and the later line (1457.45, remittance '202600058') appears to be the remaining balance. 1145.14 + 1457.45 = 2602.59, confirming the two instalments together settle the invoice.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1036,
+    "output_tokens": 219
+   }
+  },
+  "ebbd4e3399a0f72dc4a8c994263341213fd180ad7ca2ebe0239ea7944a4c769b": {
+   "seconds": 1.94,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-029\",\"amount\":17267.22}],\"confidence\":0.92,\"explanation\":\"The incoming SEPA transfer of 17,267.22 € exactly matches the sole open invoice INV-029 (FA-2026-0022) for the same amount, with no other candidates or unsettled lines. The exact amount match is decisive despite the lack of a remittance reference.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 832,
+    "output_tokens": 112
+   }
+  },
+  "ebe66177c230ec927429467b7ab3c293f054ce501c95ffdcc7e870ef300afa64": {
+   "seconds": 2.3,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-076\",\n      \"amount\": 14049.53\n    }\n  ],\n  \"confidence\": 0.92,\n  \"explanation\": \"The incoming SEPA transfer of 14,049.53 € exactly matches the sole open invoice INV-076 (FA-2026-0057) for the same amount, with no other unsettled lines or competing candidates. The booking date (2026-11-19) is consistent with the due date (2026-11-08), suggesting a normal payment.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 832,
+    "output_tokens": 168
+   }
+  },
+  "f0374f32c4fb9bd4c821fa1a646e3bfcf1baf683d7fded63f09d5ff5b8d78132": {
+   "seconds": 2.44,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-013\",\"amount\":6124.77}],\"confidence\":0.92,\"explanation\":\"The label explicitly references FA-2026-0010 (INV-013) and the counterparty is Cabinet Aubrelin SAS, matching the invoice. The payment of 6124.77 is 10.62 below the open balance of 6135.39, consistent with a bank fee deduction, which is common in French SEPA transfers.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1413,
+    "output_tokens": 126
+   }
+  },
+  "f6fb08398a145b1b5f4ad2e228861038e497528eb6374de9ba9e60b5b1158b6a": {
+   "seconds": 3.42,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-034\",\"amount\":1901.63}],\"confidence\":0.82,\"explanation\":\"Fabrique Ferrandiere SARL pays 1 901.63 € (an 'Abonnement' instalment) on 2026-10-20. Two invoices share that exact amount (INV-034 and INV-067); the customer settles the oldest open invoice first, so INV-034 (issued 2026-08-28) is the natural target. The later 1 901.63 € lines on 2026-11-05 and 2026-11-25 would then cover INV-067 and a partial of INV-074.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1518,
+    "output_tokens": 189
+   }
+  },
+  "f7a4e2098363db83f38edd055f63764dd5bbdbf1e635d5771b0f44983c3d3055": {
+   "seconds": 2.22,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-074\",\"amount\":8443.15}],\"confidence\":0.95,\"explanation\":\"The line amount (8443.15) exactly matches the open balance of INV-074 from Fabrique Ferrandiere SARL, and the other unsettled lines from the same counterparty are monthly instalments of 1901.63 that do not individually or collectively account for this amount. No other candidate exists, and the exact amount match is conclusive.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1212,
+    "output_tokens": 121
+   }
+  },
+  "fc5675659ea3852737d357529724621e75a5767a1eb7001c6b078a9a4c3e0c63": {
+   "seconds": 2.7,
+   "text": "{\n  \"verdict\": \"match\",\n  \"allocations\": [\n    {\n      \"invoice_id\": \"INV-076\",\n      \"amount\": 14049.53\n    }\n  ],\n  \"confidence\": 0.95,\n  \"explanation\": \"The incoming SEPA transfer of 14,049.53 € exactly matches the open balance of INV-076 (FA-2026-0057) to the cent, and the booking date (2026-11-19) falls within the payment window (due 2026-11-08). The other candidate (INV-090, 14,279.41 €) does not match the amount.\"\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 966,
+    "output_tokens": 182
+   }
+  }
+ },
+ "batch": false,
+ "model": "qwen4",
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "temperature": 0
+ },
+ "provider": "local"
+}

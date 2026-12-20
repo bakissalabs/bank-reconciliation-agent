@@ -1,0 +1,320 @@
+{
+ "answers": {
+  "068fb92581eb9631304c89262515c0ad16c2dc5743b0e0c5c2025121e87c72bb": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-037\",\"amount\":12745.19}],\"confidence\":0.72,\"explanation\":\"The credit of 12745.19 exactly equals the open balance of FA-2026-0029 (Comptoir Gravonne SARL), the only open invoice with that amount, and it arrived on 2026-10-01, just after the 2026-09-29 due date. The line has no counterparty or reference, so the match rests on the amount alone and should be checked.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 331,
+    "output_tokens": 277
+   }
+  },
+  "0a38ea3a895fd94627d9a84dc2c951deaa94ca2f9d2af8a670a04bad48125067": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-011\",\"amount\":1145.14}],\"confidence\":0.95,\"explanation\":\"The remittance cites invoice 202600058 with '1/2', so this is the first instalment to Ateliers Mirandol SAS. The later 1457.45 line for the same reference adds up exactly to the 2602.59 total, so INV-011 stays open for the balance.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 545,
+    "output_tokens": 211
+   }
+  },
+  "0ea6549f9fac1771223ff7caf509317af70dba539a9a2dab11a7b9cac40cd73c": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-005\",\"amount\":6080.95}],\"confidence\":0.9,\"explanation\":\"The remittance 'FA-2026-0003 1/2' marks this as the first of two instalments on INV-005 (open 10134.91), and 6080.95 is exactly 60% of it. The later 'FA-2026-0003 acompte' line of 4053.96 makes up the other 40%, so INV-005 stays open after this part payment.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1522,
+    "output_tokens": 359
+   }
+  },
+  "1d7c1a3490b50465a59fe433b7bb0c2dcd879f88d9e417e54295afee06bf9b22": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-041\",\"amount\":841.01}],\"confidence\":0.7,\"explanation\":\"The credit of 841.01 on 2026-10-12 equals to the cent the open balance of INV-041 (FA-2026-0032, Compagnie Valbrune SAS, due 2026-10-05), the only open invoice of that amount. There is no reference or counterparty name to confirm the payer, so the match rests on the amount alone.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 327,
+    "output_tokens": 304
+   }
+  },
+  "26263685ba35dca9d3b0738b44deaa8873764ae527bbfd1be3e4bec8b1d82822": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-025\",\"amount\":425.19}],\"confidence\":0.93,\"explanation\":\"The remittance cites invoice 2026/0680 from Cabinet Termanon SA as an 'acompte', so this is a part payment of INV-025. With the two earlier unsettled instalments of 601.13 and 439.86, it adds up to exactly the 1466.18 total.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 711,
+    "output_tokens": 269
+   }
+  },
+  "292b18a3f3cf05820f430c2cdce721a05a5e0fdea6262a13ba3aa4fd653a3b57": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-076\",\"amount\":14049.53}],\"confidence\":0.8,\"explanation\":\"The credit of 14049.53 exactly equals the full open balance of the only candidate, FA-2026-0057 (Laboratoire Durandeau EURL), and it was received on 2026-11-19, shortly after the 2026-11-08 due date. The line has no reference or payer name, so the match rests on the precise amount alone and should be checked.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 332,
+    "output_tokens": 266
+   }
+  },
+  "2b15f49a3e00fd6f0da0fb8ed2ca55bfcc59098ece6a31af8c30d2e118172586": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-009\",\"amount\":1204.87}],\"confidence\":0.88,\"explanation\":\"The line cites FA-2026-0007 as an 'acompte' from Maison Montclarin SASU, so it is a partial payment of INV-009. With the earlier unsettled line of 4532.63 ('1/2'), it adds up to exactly the 5737.50 open balance.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 577,
+    "output_tokens": 309
+   }
+  },
+  "2b8e5162a3d98d54670848bc02d6081d2a40c78cb514bc5eac2844abf46794a5": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-005\",\"amount\":4053.96}],\"confidence\":0.93,\"explanation\":\"The remittance cites FA-2026-0003 as an instalment (\\\"acompte\\\"). Together with the earlier unsettled \\\"1/2\\\" line of 6080.95 from Comptoir Gravonne, it adds up to exactly the 10134.91 invoice total, so this is a partial payment of INV-005.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 915,
+    "output_tokens": 283
+   }
+  },
+  "2d5112188f9d159057470232986375b07fc6cf1076d83bc55be960fe1294e360": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-061\",\"amount\":888.67}],\"confidence\":0.93,\"explanation\":\"The transfer from Agence Ostrevan cites FA-2026-0044, which has an open balance of 888.67. The 889.00 paid is a round-up to the euro, so the invoice receives its open balance and the 0.33 excess is a gap to book separately.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 381,
+    "output_tokens": 138
+   }
+  },
+  "390ff739ca3e72a53afbdd9520dd314089ebd3e3979873951bf004d13dbd1263": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-034\",\"amount\":1901.63}],\"confidence\":0.8,\"explanation\":\"Fabrique Ferrandiere pays a recurring 1901.63 subscription and has no earlier unsettled lines, so this 2026-10-20 payment most likely settles the oldest open invoice of that amount, FA-2026-0026 (issued 2026-08-28). The reference only says 'Abonnement', so it could also be meant for FA-2026-0050.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1103,
+    "output_tokens": 319
+   }
+  },
+  "3d6d3d860e52afc797ba8faf5e7eae698c5d99497c78932b188d7fbde94cfe95": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-025\",\"amount\":601.13}],\"confidence\":0.93,\"explanation\":\"The remittance \\\"Acompte 2026/0680\\\" names invoice INV-025 from Cabinet Termanon SA, and 601.13 is a partial payment against its open balance of 1466.18. The invoice stays open, and the two later acompte lines (439.86 and 425.19) together make up the exact remainder.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 707,
+    "output_tokens": 156
+   }
+  },
+  "3dff33de8224d7006418a220aac3ee2c6f9a314cac7c232a1e8b86cf1ce5913c": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":4085.37}],\"confidence\":0.85,\"explanation\":\"The line cites FA-2026-0012 as an instalment (\\\"1/3\\\"), and with the two later \\\"acompte\\\" lines for the same invoice (121.95 and 1890.24) it adds up to exactly 6097.56. It is therefore a partial payment of INV-015, which stays open, though the amount is about two-thirds of the invoice despite the \\\"1/3\\\" label.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 752,
+    "output_tokens": 358
+   }
+  },
+  "46fbc7053f3745fa8a371ad1a662649aefb93e500c9fed2508db59be7a05211d": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":121.95}],\"confidence\":0.9,\"explanation\":\"The remittance 'Acompte FA-2026-0012' marks this line as an instalment on INV-015, so it is a partial payment of 121.95 against an open balance of 6097.56. Together with the other unsettled Gravonne instalments on the same invoice (4085.37 on 22 Sept and 1890.24 on 3 Nov), it adds up exactly to 6097.56.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1095,
+    "output_tokens": 343
+   }
+  },
+  "4754035aa1782fe7268fef2bd1d79f07644096b615b30e1834ad810f33565bf6": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-033\",\"amount\":592.02}],\"confidence\":0.9,\"explanation\":\"The remittance 'Solde FA-2026-0025' names INV-033, and the earlier unsettled line of 347.70 ('FA-2026-0025 1/2') plus this 592.02 equals exactly the 939.72 total. This line is the second instalment; the invoice will close fully once the 347.70 line is also matched.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 566,
+    "output_tokens": 282
+   }
+  },
+  "4804bd50b757c8a9daa5f026fc1d088159a85f77d3b6d56d335e88c27e1dd17f": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-029\",\"amount\":17267.22}],\"confidence\":0.72,\"explanation\":\"The credit of 17267.22 exactly equals the full open balance of FA-2026-0022 (Ateliers Fendrel EURL, due 2026-09-26), the only candidate. However, the line has no counterparty name or reference, so the match rests on the amount alone and should be checked.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 331,
+    "output_tokens": 344
+   }
+  },
+  "4cdae6f45fe95c44795cfc7d788a4f1ccd63e446aae8c2fa19b4e1be33733a23": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-025\",\"amount\":439.86}],\"confidence\":0.95,\"explanation\":\"The remittance 'Acompte 2026/0680' marks this 439.86 as an instalment on invoice 2026/0680 (INV-025) from Cabinet Termanon. The three instalment lines (601.13, 439.86 and 425.19) add up to exactly the 1466.18 total, so the invoice stays open after this payment.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 709,
+    "output_tokens": 275
+   }
+  },
+  "52a6851362cd119660bec06c3cc23351ebc11fe1c748894a598be46ab750ccdb": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-011\",\"amount\":1457.45}],\"confidence\":0.93,\"explanation\":\"The label cites invoice 202600058 (Ateliers Mirandol SAS, 2602.59). The earlier unsettled line of 1145.14 marked '1/2' plus this 1457.45 add up to exactly 2602.59, so this line is the second instalment and a partial payment of INV-011.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1162,
+    "output_tokens": 287
+   }
+  },
+  "66a57c9eb7cbd9f3c2a21434dc90f1ed14f9a84d2b36c00d7ee64d341d4576a3": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"no_invoice\",\"allocations\":[],\"confidence\":0.9,\"explanation\":\"This 1409.25 payment to Maison Lorvane SA cites INV-00574, which line 20261030-0144 already settled in full for the same amount on 2026-10-30 (open balance 0.00). It looks like a duplicate payment, not a new settlement.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 410,
+    "output_tokens": 122
+   }
+  },
+  "7d626ba89f9d0746f29c0224595c6c87e4908e59afa3e181841d39fa8c15374d": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-074\",\"amount\":8443.15}],\"confidence\":0.72,\"explanation\":\"The line has no reference or payer name, but 8443.15 matches to the cent the full open balance of FA-2026-0056 (Fabrique Ferrandiere, issued 2026-10-07, due 2026-11-06), and it was received within the payment term. The match rests on the amount alone, so the payer should be confirmed; the customer's other 1901.63 transfers are a separate monthly subscription.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 818,
+    "output_tokens": 399
+   }
+  },
+  "8fb2f9227bf6ad293b5be51e10a09c7d08e539636d0e7f75576b5162c16e9bac": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-068\",\"amount\":5702.71}],\"confidence\":0.8,\"explanation\":\"The line carries no reference or payer name, but its amount of 5702.71 equals INV-068 (FA-2026-0051, Cabinet Hautrive) to the cent, and it was received on 2026-10-23, after the 2026-09-29 issue date and before the due date. The other candidate, INV-009, is already covered by two earlier Maison Montclarin lines (4532.63 + 1204.87 = 5737.50); the match rests on amount alone, so the payer is unconfirmed.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 816,
+    "output_tokens": 401
+   }
+  },
+  "9a7a845e9a012f9bd9999cebf03a86a805e60ee74ae743d8ded50916beb8a9fc": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-020\",\"amount\":2309.87}],\"confidence\":0.8,\"explanation\":\"Our transfer to Ateliers Gervalon cites FC000248 (INV-020), so it pays that invoice. It is 7.87 below the 2317.74 open balance, so it is booked as a partial payment and 7.87 stays open; check whether this was a discount or a deduction.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 368,
+    "output_tokens": 360
+   }
+  },
+  "9cf5581869d171d47210e68a39632104754ad51923e7a6415eb056985c88d156": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-013\",\"amount\":6124.77}],\"confidence\":0.86,\"explanation\":\"Cabinet Aubrelin SAS's transfer cites FA-2026-0010 (INV-013, open 6135.39) and pays 6124.77, which is 10.62 short. The whole line goes to INV-013, which stays open for 10.62. The gap is somewhat large for bank fees, so a reviewer should decide whether to chase the remainder or write it off.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1050,
+    "output_tokens": 330
+   }
+  },
+  "a0fbf67a7c3ad29867c3fcb71035fce56e8e8ee7a33cad079af37ee54383cbf9": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-092\",\"amount\":1901.63}],\"confidence\":0.8,\"explanation\":\"Fabrique Ferrandiere pays 1901.63 every month, and two earlier unsettled lines of that amount (20 Oct, 5 Nov) take the oldest open invoices, INV-034 and INV-067. This 25 Nov line therefore settles the next one in issue order, INV-092 (FA-2026-0066, issued 28 Oct); the 8443.15 invoice is a different amount.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1245,
+    "output_tokens": 362
+   }
+  },
+  "a441543d8afe7d9ab439a27dd5dfc345aa16d23a28607b1af6263b160f4aed9d": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-015\",\"amount\":1890.24}],\"confidence\":0.93,\"explanation\":\"Comptoir Gravonne's transfer cites FA-2026-0012 as an 'acompte' (instalment), so 1890.24 goes to INV-015 as a partial payment within its 6097.56 open balance. Together with the earlier unsettled instalments on the same invoice (4085.37 and 121.95), it adds up to exactly 6097.56.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1988,
+    "output_tokens": 326
+   }
+  },
+  "b88a0a98880026ac0c22ca74063be6926aacfc3ad7828834f0ac987b37a926dd": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"no_invoice\",\"allocations\":[],\"confidence\":0.9,\"explanation\":\"Line 20261005-0083 pays 5513.09 with reference FA-2026-0013, but that invoice (INV-016) was already fully settled on 2026-09-30 by line 20260930-0071 for the same amount. This is a duplicate payment, so it settles no open invoice.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 431,
+    "output_tokens": 129
+   }
+  },
+  "c16e8694699a6581bab70aed30d1ae396e42f032ba1e6d1c44fe28ada7baf15e": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-067\",\"amount\":1901.63}],\"confidence\":0.8,\"explanation\":\"Fabrique Ferrandiere pays a monthly 1901.63 ('Mensualite'), and three open invoices carry that amount. The earlier unsettled 1901.63 line of 2026-10-20 takes the oldest, FA-2026-0026, so this 2026-11-05 line takes the next one, FA-2026-0050 (issued 2026-09-28).\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 1243,
+    "output_tokens": 359
+   }
+  },
+  "c40375a201c422df86ef5171c0bd1cb8d25da96b79456ae9290f434ce9a37127": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"no_invoice\",\"allocations\":[],\"confidence\":0.88,\"explanation\":\"Invoice F2026-869 (979.50) was already fully paid by line 20260911-0021 on 2026-09-11, and its open balance is 0.00. This 2026-09-13 transfer to Compagnie Jarlemont EURL carries the same reference and the same amount, so it looks like a duplicate payment rather than a new settlement.\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1100,
+    "input_tokens": 422,
+    "output_tokens": 148
+   }
+  },
+  "d9c4866bf8c998854d67137ea38628db7c3857f1abc45f614584e053e509da36": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-064\",\"amount\":6731.1}],\"confidence\":0.88,\"explanation\":\"The transfer from Studio Kervagan cites FA-2026-0047 and arrives on its due date. It is 6.32 euros below the 6737.42 open balance, which looks like bank fees withheld by the customer, so the whole amount goes to INV-064 and the small remainder stays open.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 385,
+    "output_tokens": 149
+   }
+  },
+  "dc06e44e765aeeb12500b50e784c64efbe838c3bbed116f011d546dcb160fe3f": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"no_invoice\",\"allocations\":[],\"confidence\":0.88,\"explanation\":\"This debit of 270.08 to Groupe Pradeval SARL references INV-00245. That invoice was already fully paid by line 20261014-0101 on 2026-10-14 for the same amount, and its open balance is 0.00, so this looks like a duplicate payment rather than a new settlement.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 418,
+    "output_tokens": 133
+   }
+  },
+  "e6e45db7efe7265c5dbbd252e43bd9b5d882cfe19403a138de814b75a6dc05e7": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-033\",\"amount\":347.70}],\"confidence\":0.95,\"explanation\":\"The remittance \\\"FA-2026-0025 1/2\\\" marks this line as the first instalment of INV-033 from Bureau Corvelle EURL, so the 347.70 goes to that invoice, which stays open. The later \\\"Solde FA-2026-0025\\\" line of 592.02 covers the exact remainder (347.70 + 592.02 = 939.72).\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 564,
+    "output_tokens": 174
+   }
+  },
+  "f873bcb6b06f4785ae1e4e87103db50bb08797c07b6eebde6cd03625517e60b5": {
+   "seconds": 122.0,
+   "text": "{\"verdict\":\"match\",\"allocations\":[{\"invoice_id\":\"INV-009\",\"amount\":4532.63}],\"confidence\":0.95,\"explanation\":\"The remittance cites FA-2026-0007 \\\"1/2\\\" from Maison Montclarin SASU, so this is the first instalment of INV-009 and the invoice stays open. The later line of 1204.87 also citing FA-2026-0007 brings the total to exactly 5737.50.\"}",
+   "usage": {
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 0,
+    "input_tokens": 575,
+    "output_tokens": 232
+   }
+  }
+ },
+ "batch": true,
+ "model": "claude-opus-5-5",
+ "params": {
+  "effort": "medium"
+ },
+ "provider": "claude"
+}
